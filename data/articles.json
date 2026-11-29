@@ -1,6 +1,36 @@
 [
   {
     "site": "Hatena",
+    "title": "ソフトウェアファクトリーを構築する Mastra Factory を試してみた",
+    "link": "https://azukiazusa.dev/blog/mastra-factory-software-factory/",
+    "pubDate": "2026-11-29T10:58:29.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "持続可能なコミュニティとはなにか",
+    "link": "https://speakerdeck.com/yosuke_furukawa/jizoku-kanouna-komyuniti-toha-nanika",
+    "pubDate": "2026-11-29T08:32:48.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "HTTPの更なる高速化を支える新しい輻輳制御技術",
+    "link": "https://speakerdeck.com/kazuho/http-no-saranaru-kousokuka-o-sasaeru-atarashii-fukusou-seigyo-gijutsu",
+    "pubDate": "2026-11-29T06:38:57.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "米国で広がる「バックドアエコノミー」　AI時代、生身の人間に価値再び - 日本経済新聞",
+    "link": "https://www.nikkei.com/article/DGXZQOGN040C10U6A101C2000000/",
+    "pubDate": "2026-11-29T05:43:11.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた",
+    "link": "https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-29T04:40:01.000Z"
+  },
+  {
+    "site": "Hatena",
     "title": "光が遅すぎて困るという話、星間通信でのタイムラグがわかりやすいが、半導体周りでも課題になる。 今主流のPC用CPUの周波数が5GHz、計算の間隔が0.2ナノ秒。この間に光は6cmしか進めないため、計算結果を置いておくメモリはこの空間内にないといけない。物理的に。→「そりゃそうだわ、深く考えてなかったけど」",
     "link": "https://posfie.com/@kalofollow/p/A3KLKTQ",
     "pubDate": "2026-11-29T03:42:03.000Z"
@@ -12,10 +42,16 @@
     "pubDate": "2026-11-29T02:00:25.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "すべてのものはパッチである / YAPC::Tokyo2026",
-    "link": "https://speakerdeck.com/fujiwara3/yapc-tokyo2026",
-    "pubDate": "2026-11-29T00:53:27.000Z"
+    "site": "Zenn",
+    "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
+    "link": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
+    "pubDate": "Sun, 29 Nov 2026 01:20:16 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "GASエディタに Gemini が来ない。聞いたら、とっくに来てた ── 爆速生成を GASクイックで資産化する話",
+    "link": "https://qiita.com/shu15511551/items/a71b5715cacb83fa055c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-28T23:53:07.000Z"
   },
   {
     "site": "Zenn",
@@ -24,22 +60,10 @@
     "pubDate": "2026-11-28T23:03:37.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "「女がコンテンツを廃らせる原因が研究で証明された！！」の真偽をAIに聞いてみた",
-    "link": "https://anond.hatelabo.jp/20261129001818",
-    "pubDate": "2026-11-28T16:31:38.000Z"
-  },
-  {
     "site": "Qiita",
     "title": "Claude Code GitHub Actionsが便利だしBedrockでも使えるし",
     "link": "https://qiita.com/moritalous/items/acbd691de2c262dbbd08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-11-28T14:54:56.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "ウクライナの高校2年生、GPS不要のAIドローン自動操縦システムを開発。ゼレンスキー大統領が栄誉賞授与 | テクノエッジ TechnoEdge",
-    "link": "https://www.techno-edge.net/article/2026/11/28/5843.html",
-    "pubDate": "2026-11-28T14:00:11.000Z"
   },
   {
     "site": "Qiita",
@@ -48,22 +72,28 @@
     "pubDate": "2026-11-28T13:06:20.000Z"
   },
   {
+    "site": "Hatena",
+    "title": "ソフトウェアファクトリーと信頼 - every Tech Blog",
+    "link": "https://tech.every.tv/entry/2026/11/28/090000",
+    "pubDate": "2026-11-28T12:44:25.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
     "link": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
     "pubDate": "Sat, 28 Nov 2026 12:38:14 GMT"
   },
   {
-    "site": "Qiita",
-    "title": "初めての re:Invent に行ってきます！",
-    "link": "https://qiita.com/s_moriyama/items/201f4b9bc5a3dab28a98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-28T07:50:01.000Z"
+    "site": "Zenn",
+    "title": "図解でわかるOpenShift入門",
+    "link": "https://zenn.dev/gachigachi/books/openshift-visual-guide",
+    "pubDate": "Sat, 28 Nov 2026 11:24:17 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "リファクタリング再入門 - AI時代の価値考察",
-    "link": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
-    "pubDate": "2026-11-28T05:40:29.000Z"
+    "site": "Qiita",
+    "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
+    "link": "https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-28T06:47:35.000Z"
   },
   {
     "site": "Qiita",
@@ -72,34 +102,16 @@
     "pubDate": "2026-11-28T05:31:28.000Z"
   },
   {
-    "site": "Qiita",
-    "title": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話",
-    "link": "https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-28T05:22:51.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "価格.comのAI駆動による全面刷新の現在地と振り返り",
-    "link": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611?slide=41",
-    "pubDate": "2026-11-28T04:48:16.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ",
-    "link": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
-    "pubDate": "2026-11-28T00:22:45.000Z"
+    "site": "Zenn",
+    "title": "Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成",
+    "link": "https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert",
+    "pubDate": "Sat, 28 Nov 2026 02:37:47 GMT"
   },
   {
     "site": "Zenn",
     "title": "1時間で作るPerlOS: Yet Another Perl Computer",
     "link": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
     "pubDate": "Fri, 27 Nov 2026 23:32:57 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
-    "link": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-27T23:06:16.000Z"
   },
   {
     "site": "Zenn",
@@ -112,12 +124,6 @@
     "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
     "link": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
     "pubDate": "Fri, 27 Nov 2026 16:15:44 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Innovation Sandbox on AWS v1.4 がリリースされました！",
-    "link": "https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes",
-    "pubDate": "Fri, 27 Nov 2026 06:44:56 GMT"
   },
   {
     "site": "Qiita",
@@ -138,12 +144,6 @@
     "pubDate": "Fri, 27 Nov 2026 02:47:09 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？　ひろぎんHDが直面した企業文化の壁",
-    "link": "https://www.itmedia.co.jp/business/articles/2611/27/news018.html",
-    "pubDate": "2026-11-27T02:33:46.000Z"
-  },
-  {
     "site": "Zenn",
     "title": "自宅PCを格安ファイルサーバーとして構築してみた",
     "link": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
@@ -156,18 +156,6 @@
     "pubDate": "2026-11-27T00:22:09.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
-    "link": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
-    "pubDate": "Thu, 26 Nov 2026 14:08:33 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "「日本語で」と指示しても英語に戻るClaude Codeに、Stopフックで対処してみた",
-    "link": "https://zenn.dev/hitori_pm/articles/cc955887656339",
-    "pubDate": "Thu, 26 Nov 2026 13:22:44 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "「自分でやった方が早い」が部下を育てない ― 新人リーダーの壁と「自分を超える部下」のつくりかた【権力シリーズB】",
     "link": "https://qiita.com/Nao52/items/44e3911cb090e90768d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -178,5 +166,17 @@
     "title": "勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】",
     "link": "https://qiita.com/Nao52/items/3151b515e4bf81e97349?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-11-26T10:56:27.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
+    "link": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
+    "pubDate": "2026-11-26T08:54:21.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AWS でのマルウェア解析: 安全な環境の構築 | Amazon Web Services",
+    "link": "https://aws.amazon.com/jp/blogs/news/malware-analysis-on-aws-setting-up-a-secure-environment/",
+    "pubDate": "2026-11-16T01:20:40.000Z"
   }
 ]
