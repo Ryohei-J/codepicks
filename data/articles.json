@@ -1,105 +1,159 @@
 [
   {
     "site": "Hatena",
-    "title": "「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい　最大約594万人分の注文情報など",
-    "link": "https://www.itmedia.co.jp/news/article/2611/30/2000003547/",
-    "pubDate": "2026-11-30T02:35:52.000Z"
+    "title": "Museの異常な愛情 または私は如何にして心配するのを止めてAIに管理されるようになったか - 脳髄にアイスピック",
+    "link": "https://lobotomy.hatenadiary.org/entry/2026/12/01/083549",
+    "pubDate": "2026-11-30T23:49:04.000Z"
   },
   {
     "site": "Hatena",
-    "title": "RSA暗号解読のうわさ、平元デジタル相が政府に備えを要請",
-    "link": "https://japan.cnet.com/article/35255575/",
-    "pubDate": "2026-11-30T01:56:48.000Z"
+    "title": "RSA暗号、破られていませんでした",
+    "link": "https://japan.cnet.com/article/35255620/",
+    "pubDate": "2026-11-30T23:38:10.000Z"
   },
   {
     "site": "Hatena",
-    "title": "店長がAIポップ好きなので、プロンプトをギチギチにやって作った1枚目と、ポン出しさせた2枚目を見せたら「2枚目いいね〜！」と返されて、なるほど…となった",
-    "link": "https://togetter.com/li/2776710",
-    "pubDate": "2026-11-30T01:36:54.000Z"
+    "title": "Googleアカウントがバンされた時に取るべき行動をまとめた「bannedfromgoogle」",
+    "link": "https://gigazine.net/news/20261201-bannedfromgoogle/",
+    "pubDate": "2026-11-30T23:05:51.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "pstackのアーキテクチャ解説と日本語リファレンス：スキル設計を読み解き、別ドメインへ移植する",
+    "link": "https://llyql57e4w.artifactshare.link/",
+    "pubDate": "2026-11-30T22:46:32.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Google、アカウントの誤凍結対策を強化　AI利用による停止騒動を受け、SMS認証を拡大",
+    "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
+    "pubDate": "2026-11-30T22:30:54.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Cursor is now Grok Build",
+    "link": "https://grok.com/news/cursor-is-now-grok-build",
+    "pubDate": "2026-11-30T18:56:49.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+    "link": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+    "pubDate": "2026-11-30T17:30:58.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
+    "link": "https://zenn.dev/bishi/articles/20261130a_article",
+    "pubDate": "Mon, 30 Nov 2026 11:32:27 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+    "link": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
+    "pubDate": "Mon, 30 Nov 2026 10:33:14 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+    "link": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+    "pubDate": "Mon, 30 Nov 2026 09:39:43 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "WebブラウザでLinuxが動作する「unkernel 0.3」リリース、USBやシリアルポート、Bluetoothをサポート | gihyo.jp",
+    "link": "https://gihyo.jp/article/2026/11/unkernel-03",
+    "pubDate": "2026-11-30T08:13:28.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る",
+    "link": "https://qiita.com/songchong/items/60ed7d9056db1c433556?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-30T08:05:08.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "エージェントと画面の間に AG-UI を推す理由",
+    "link": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+    "pubDate": "Mon, 30 Nov 2026 06:47:29 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "社内ポータルで生じる「探しづらさ」は、見た目の改善や検索機能だけでは解決しない―IA（情報アーキテクチャ）で紐解く設計アプローチ",
+    "link": "https://qiita.com/RisaMoriya/items/d85a1345abe5a035cddf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-30T06:30:03.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "1か月でAIを2回乗り換えた。それでも仕事の文脈を失わなかった理由",
+    "link": "https://zenn.dev/upgradetech/articles/0b3b52ecd807f1",
+    "pubDate": "Mon, 30 Nov 2026 05:49:15 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Flutter Webの入力補助を、もう少し快適にした話",
+    "link": "https://zenn.dev/simplex/articles/45024f35486ac4",
+    "pubDate": "Mon, 30 Nov 2026 05:23:51 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」",
+    "link": "https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-30T03:50:34.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+    "link": "https://zenn.dev/watany/articles/c71f53f8c99002",
+    "pubDate": "Mon, 30 Nov 2026 02:52:33 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった",
+    "link": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+    "pubDate": "Mon, 30 Nov 2026 02:30:05 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "【VIVANT×AWS・後編】1億ドルの誤送金、AWSなら防げてた！？",
+    "link": "https://qiita.com/KyoyaNishida/items/52e57882eb1814ee43c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-30T01:58:09.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「目的」って、そんなに重要ですか？",
+    "link": "https://blog.tinect.jp/?p=91634",
+    "pubDate": "2026-11-30T01:16:00.000Z"
   },
   {
     "site": "Zenn",
     "title": "作って学ぶ Void のしくみ",
     "link": "https://zenn.dev/morinokami/books/how-void-works",
-    "pubDate": "Sun, 29 Nov 2026 23:51:43 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "Google Play、個人開発者の住所・電話番号を全世界に公開へ　日本も対象に",
-    "link": "https://japan.cnet.com/article/35255565/",
-    "pubDate": "2026-11-29T23:19:03.000Z"
+    "pubDate": "2026-11-30T01:03:43.000Z"
   },
   {
     "site": "Zenn",
-    "title": "ゲーム理論×シミュレーション: 囚人のジレンマの終了条件と Rust による実装",
-    "link": "https://zenn.dev/akitenkrad/articles/d686aa9761d6e5",
-    "pubDate": "Sun, 29 Nov 2026 23:00:05 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ - Qiita",
-    "link": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090",
-    "pubDate": "2026-11-29T22:16:02.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "【特集】 メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた",
-    "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html",
-    "pubDate": "2026-11-29T21:26:00.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "カンファレンスに出てみたい気持ちも失せてきた｜syakushinineko",
-    "link": "https://sizu.me/syakushinineko/posts/mrh17o7z82bd",
-    "pubDate": "2026-11-29T21:07:04.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
-    "link": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-29T19:05:48.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと",
-    "link": "https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-29T19:05:08.000Z"
+    "title": "AI 時代のオンボーディング",
+    "link": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+    "pubDate": "Mon, 30 Nov 2026 01:00:07 GMT"
   },
   {
     "site": "Zenn",
-    "title": "Prisma のトランザクションを引数で引き回さずに、1 つのユースケースで複数の集約を更新する",
-    "link": "https://zenn.dev/jay_gatsby/articles/c237e520809158",
-    "pubDate": "Sun, 29 Nov 2026 16:08:10 GMT"
+    "title": "Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話",
+    "link": "https://zenn.dev/ncdc/articles/4d8ab113af5ff8",
+    "pubDate": "Mon, 30 Nov 2026 00:15:55 GMT"
   },
   {
     "site": "Qiita",
-    "title": "ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita",
-    "link": "https://qiita.com/k2_naka/items/7ae283ff0157c35aee60",
-    "pubDate": "2026-11-29T13:23:11.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "一人の男がMuseに全てかけた結果｜活用事例・Tips・注意点まとめ",
-    "link": "https://zenn.dev/sunagaku/articles/muse-ni-zenbu-kakero",
-    "pubDate": "2026-11-29T11:16:35.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "AI にデータを丸ごと読ませてない？",
-    "link": "https://zenn.dev/motimotinotch/articles/afa2b7300c7680",
-    "pubDate": "Sun, 29 Nov 2026 10:32:36 GMT"
+    "title": "【デンソー超え】Opus5.5が世界最高精度のQRコードスキャナーを作った【個人開発】",
+    "link": "https://qiita.com/yangon/items/25584d343d0345b95dbb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-29T23:47:09.000Z"
   },
   {
     "site": "Qiita",
-    "title": "Day0 (11/29) AWS re:Invent 2026 参加レポート・現地速報",
-    "link": "https://qiita.com/yakumo_09/items/5c75166a042d81a55a7d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-29T09:33:23.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "1枚も自分で書かずAIで提案書を作る方法｜田中 亨",
-    "link": "https://note.com/leal_impala1812/n/nacc7c05362a2",
-    "pubDate": "2026-11-29T09:13:22.000Z"
+    "title": "仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える",
+    "link": "https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-11-29T15:56:15.000Z"
   },
   {
     "site": "Qiita",
@@ -108,34 +162,10 @@
     "pubDate": "2026-11-29T07:48:28.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "Rails・Snails・Goで同じAPIを作ってPostgreSQLの100万行で比較してみた",
-    "link": "https://zenn.dev/okamyuji/articles/snails-rails-go-postgres-bench",
-    "pubDate": "Sun, 29 Nov 2026 07:22:11 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "複数サービス構成でのフィーチャーフラグ導入設計",
-    "link": "https://zenn.dev/yasuakiomokawa/articles/14b996f741648f",
-    "pubDate": "Sun, 29 Nov 2026 07:03:40 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "新卒データエンジニア向けのおすすめ書籍など",
-    "link": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
-    "pubDate": "Sun, 29 Nov 2026 06:33:13 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた",
     "link": "https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-11-29T04:40:01.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
-    "link": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
-    "pubDate": "Sun, 29 Nov 2026 01:20:16 GMT"
   },
   {
     "site": "Qiita",
@@ -144,39 +174,9 @@
     "pubDate": "2026-11-28T13:06:20.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
-    "link": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-    "pubDate": "Sat, 28 Nov 2026 12:38:14 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "【新卒エンジニア体験記】苦しい日もあった入社7か月の記録",
-    "link": "https://qiita.com/fuyunoki/items/d9fad1d25a7c5dd8d577?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-28T12:28:25.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "図解でわかるOpenShift入門",
-    "link": "https://zenn.dev/gachigachi/books/openshift-visual-guide",
-    "pubDate": "Sat, 28 Nov 2026 11:24:17 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
     "link": "https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-11-28T06:47:35.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "初心者がダイエットアプリ作ってみた【個人開発】",
-    "link": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-28T05:31:28.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "【公式】Pyxelのユーザー作品集に「Play」ボタン追加！ ブラウザですぐに遊べます",
-    "link": "https://qiita.com/kitao/items/21044c77a6abe10afd80?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-11-27T06:25:53.000Z"
   }
 ]
