@@ -1,21 +1,63 @@
 [
   {
     "site": "Hatena",
+    "title": "AI動画「おっさんしかいないちいかわ」が思った以上にちいかわで、なんかかわいく見えてくる「登場人物をおっさんに入れ替えても魅力が変わらないな」",
+    "link": "https://togetter.com/li/2779718",
+    "pubDate": "2026-12-07T04:08:15.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "言われた解決方法を作る前に、業務の前提を変える提案をする - Speee DEVELOPER BLOG",
+    "link": "https://tech.speee.jp/entry/change-business-premise-before-building",
+    "pubDate": "2026-12-07T02:31:33.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "日本を代表するあの和菓子、最新のAndroid 18のコードネームに採用され世界デビューへ【やじうまWatch】",
+    "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2162388.html",
+    "pubDate": "2026-12-07T02:24:38.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "480回計測して分かった、Claude Codeのトークン節約 - Findy Tech Blog",
+    "link": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+    "pubDate": "2026-12-07T01:09:48.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「Active Directory」の仕組みを解説する日本語技術書が「GitHub」で無償公開／「Windows Server 2025」が対象。全76章、図1,400点・画面2,300点のボリューム【やじうまの杜】",
+    "link": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162300.html",
+    "pubDate": "2026-12-07T00:49:35.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+    "link": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+    "pubDate": "Mon, 07 Dec 2026 00:00:08 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
+    "link": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
+    "pubDate": "Sun, 06 Dec 2026 23:00:06 GMT"
+  },
+  {
+    "site": "Hatena",
     "title": "SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半",
     "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
     "pubDate": "2026-12-06T20:52:27.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか　8、9日も全劇場休館",
-    "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
-    "pubDate": "2026-12-06T20:20:55.000Z"
+    "site": "Zenn",
+    "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+    "link": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+    "pubDate": "Sun, 06 Dec 2026 15:00:07 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "Chrome の P-256 CA サポート廃止予告（2027年3月）を受けて、ACM で発行した証明書チェーンを確認してみた | DevelopersIO",
-    "link": "https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/",
-    "pubDate": "2026-12-06T12:55:01.000Z"
+    "site": "Zenn",
+    "title": "Unity：CoreCLR が来るので、C# 14 / .NET 10 までに増えた機能をおさらいする",
+    "link": "https://zenn.dev/ruccho/articles/unity-coreclr-features",
+    "pubDate": "Sun, 06 Dec 2026 15:00:05 GMT"
   },
   {
     "site": "Qiita",
@@ -24,16 +66,10 @@
     "pubDate": "2026-12-06T11:08:12.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "AI企業が開示した暗号解析進展と耐量子暗号への移行前倒しについてまとめてみた - piyolog",
-    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/06/182337",
-    "pubDate": "2026-12-06T10:14:53.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "暗号技術を知ろう",
-    "link": "https://speakerdeck.com/tetsu1008/angou-gijutsu-o-shirou",
-    "pubDate": "2026-12-06T08:59:27.000Z"
+    "site": "Zenn",
+    "title": "AWS Context をマネジメントコンソールでひと通り触ってみた",
+    "link": "https://zenn.dev/aws_japan/articles/f150a96c913d8a",
+    "pubDate": "Sun, 06 Dec 2026 09:02:48 GMT"
   },
   {
     "site": "Qiita",
@@ -73,21 +109,15 @@
   },
   {
     "site": "Zenn",
-    "title": "Google Apps Scriptをローカルで開発する",
-    "link": "https://zenn.dev/bita/articles/a78c1aac88a69b",
-    "pubDate": "Sun, 06 Dec 2026 00:00:07 GMT"
-  },
-  {
-    "site": "Zenn",
     "title": "各社 ontology プロダクトの思想を比較する",
     "link": "https://zenn.dev/aishift/articles/22a98ea5311bed",
     "pubDate": "Sun, 06 Dec 2026 00:00:07 GMT"
   },
   {
     "site": "Zenn",
-    "title": "「設計書って何を書いたらいいの？」と思ったときに読む本で考えたこと",
-    "link": "https://zenn.dev/yoshipon_tech/articles/e075532c1e9b71",
-    "pubDate": "Sat, 05 Dec 2026 23:48:36 GMT"
+    "title": "Google Apps Scriptをローカルで開発する",
+    "link": "https://zenn.dev/bita/articles/a78c1aac88a69b",
+    "pubDate": "Sun, 06 Dec 2026 00:00:07 GMT"
   },
   {
     "site": "Qiita",
@@ -118,36 +148,6 @@
     "title": "AIに任せて作った個人ツールたち",
     "link": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
     "pubDate": "Sat, 05 Dec 2026 15:00:07 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "世界中の古書店に殺到する「大量注文」　店主たちが直面する倫理的な問い | 売るべきか拒むべきか",
-    "link": "https://courrier.jp/news/archives/467623/",
-    "pubDate": "2026-12-05T10:55:57.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
-    "link": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
-    "pubDate": "Sat, 05 Dec 2026 02:59:20 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Skill / MCP と計測でたわむれる",
-    "link": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
-    "pubDate": "Sat, 05 Dec 2026 01:00:16 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "自分で作ったものをやめた話",
-    "link": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
-    "pubDate": "Fri, 04 Dec 2026 23:00:06 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
-    "link": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-    "pubDate": "Fri, 04 Dec 2026 22:15:26 GMT"
   },
   {
     "site": "Qiita",
