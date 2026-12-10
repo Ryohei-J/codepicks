@@ -1,57 +1,141 @@
 [
   {
     "site": "Hatena",
-    "title": "エンジニアの書類選考で職務経歴書をどう読むか - タケハタのブログ",
-    "link": "https://blog.takehata-engineer.com/entry/reviewing-engineer-resumes",
-    "pubDate": "2026-12-09T13:30:30.000Z"
+    "title": "【速報】マイクロソフト製品に深刻な脆弱性",
+    "link": "https://www.47news.jp/15360739.html",
+    "pubDate": "2026-12-10T11:14:44.000Z"
   },
   {
     "site": "Hatena",
-    "title": "2.5ちゃんねる - Muse専用匿名掲示板",
-    "link": "https://25ch.jp/",
-    "pubDate": "2026-12-09T11:01:10.000Z"
+    "title": "Windowsのサーバー向けソフト「IIS」などに脆弱性　日米の政府機関、悪用を確認 - 日本経済新聞",
+    "link": "https://www.nikkei.com/article/DGXZQOUC106OI0Q6A211C2000000/",
+    "pubDate": "2026-12-10T10:42:52.000Z"
   },
   {
     "site": "Hatena",
-    "title": "ソフトウェア幼年期の終り - keroxpのScrapbox",
-    "link": "https://scrapbox.io/keroxp/%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E5%B9%BC%E5%B9%B4%E6%9C%9F%E3%81%AE%E7%B5%82%E3%82%8A",
-    "pubDate": "2026-12-09T10:54:15.000Z"
+    "title": "マツダがOpenAIと協力して自動車開発にAIを活用する取り組みを進行中、Astraが「CX-5の空力最適化」「衝突安全性の向上」などに役立つ",
+    "link": "https://gigazine.net/news/20261210-mazda-openai-automotive-design/",
+    "pubDate": "2026-12-10T09:18:52.000Z"
   },
   {
     "site": "Zenn",
-    "title": "Terraform で URL Map から外したバックエンドサービスを削除出来ない理由",
-    "link": "https://zenn.dev/mochilike/articles/be1e28b553c22f",
-    "pubDate": "Wed, 09 Dec 2026 10:02:12 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】",
-    "link": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html",
-    "pubDate": "2026-12-09T09:48:00.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "MuseとLinearで人生の進捗を管理する｜三雲岳斗",
-    "link": "https://note.com/nimbus_iii/n/nfb7f426b07f9",
-    "pubDate": "2026-12-09T09:24:31.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "Lean 4で仮定法なし可解を証明し、TypeScriptへ変換して動かすロジックパズル「ぺこらを探せ」を作った",
-    "link": "https://s.conao3.com/blog/2026/2ce74f",
-    "pubDate": "2026-12-09T08:52:26.000Z"
+    "title": "DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録",
+    "link": "https://zenn.dev/bita/articles/504ba1c06f18f3",
+    "pubDate": "Thu, 10 Dec 2026 07:55:53 GMT"
   },
   {
     "site": "Zenn",
-    "title": "TypeScript 7（tsgo）を約半年、実運用してみて",
-    "link": "https://zenn.dev/luup_developers/articles/server-kuri-tsgo-20261209",
-    "pubDate": "Wed, 09 Dec 2026 08:00:06 GMT"
+    "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+    "link": "https://zenn.dev/microcms/articles/b46c5028f73452",
+    "pubDate": "Thu, 10 Dec 2026 07:27:28 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "一部ゲームタイトルにおける緊急メンテナンスおよびゲームの利用に関するデータの漏えいについてのお詫びとご報告 | お知らせ | 株式会社Cygames（サイゲームス）",
+    "link": "https://www.cygames.co.jp/news/id-25214/",
+    "pubDate": "2026-12-10T06:26:25.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "【中編】Metaに、あなたの人生を預けていいのか。「嫌なら使わない」では、守れない — Data is CITY",
+    "link": "https://teleport.jp/dataiscity/feature-meta-muse-2/",
+    "pubDate": "2026-12-10T03:03:20.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "生成AIを使ってちゃんとテックブログを書く",
+    "link": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
+    "pubDate": "Thu, 10 Dec 2026 03:00:08 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "Kindle、本の分類に長らく用いられてきたコレクション機能を廃止。新たにタグ機能に移行へ【やじうまWatch】",
+    "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2163489.html",
+    "pubDate": "2026-12-10T02:47:46.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "電話番号って、調べると面倒くさい",
+    "link": "https://zenn.dev/dress_code/articles/phone-number-validation",
+    "pubDate": "Thu, 10 Dec 2026 01:00:09 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
+    "link": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
+    "pubDate": "Thu, 10 Dec 2026 01:00:06 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "完全にAIに実装を任せるようになるまで",
+    "link": "https://zenn.dev/morikauche/articles/200afa8ab676ee",
+    "pubDate": "Thu, 10 Dec 2026 01:00:06 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "それ、本当に日本から？ 「X」（Twitter）投稿がどの国・地域からかを示す「X-Posed」／「Chrome」「Firefox」などに対応する拡張機能。特定の国・地域のポストを隠すことも【やじうまの杜】",
+    "link": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162921.html",
+    "pubDate": "2026-12-09T23:32:15.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "ふつうのプロダクト",
+    "link": "https://zenn.dev/orihorih/articles/72b73dbf446c1b",
+    "pubDate": "Wed, 09 Dec 2026 22:30:44 GMT"
   },
   {
     "site": "Qiita",
-    "title": "仕様書のいらない、AI時代の新開発フロー作ってみた - Qiita",
-    "link": "https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890",
-    "pubDate": "2026-12-09T05:29:50.000Z"
+    "title": "VSCodeのDev Containersフリーズ問題の対処法と学び",
+    "link": "https://qiita.com/Gakuto1112/items/e4ee83522b18fb5addf3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-09T22:07:06.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "【CloudWatch Logs】10個のはずが45個！保持期間ポリシーのドライランで見えた無期限の落とし穴",
+    "link": "https://qiita.com/KyoyaNishida/items/d0e089250cd529731c59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-09T22:06:07.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "Googleスプレッドシートの「AI関数」で審査業務の効率化に挑戦",
+    "link": "https://qiita.com/tsugumiri/items/48f733708508a9e4f229?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-09T22:05:53.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "SESから自社開発に転職したQAエンジニアが感じた、役割の変化とAI時代に活きた経験",
+    "link": "https://qiita.com/skataoka/items/2a4bdd30486255fcf083?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-09T22:05:42.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "JAL、モバイルバッテリーの機内持ち込み上限を160→100Wh以下に変更。2027年1月1日搭乗分から",
+    "link": "https://travel.watch.impress.co.jp/docs/news/2163417.html",
+    "pubDate": "2026-12-09T16:47:17.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
+    "link": "https://zenn.dev/ubie_dev/articles/d247e898e01050",
+    "pubDate": "Wed, 09 Dec 2026 14:02:46 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "「AIの急速な進展により、ソフトウェア開発ライフサイクル（SDLC）が再構築される。米ガートナーが2026年以後のソフトウェアエンジニアリングの重要トレンドを予想",
+    "link": "https://www.publickey1.jp/blog/26/aisdlc2026.html",
+    "pubDate": "2026-12-09T13:54:47.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "『言語化のきっかけ』を言語化する",
+    "link": "https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-09T10:04:33.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順",
+    "link": "https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-09T09:16:06.000Z"
   },
   {
     "site": "Zenn",
@@ -60,82 +144,10 @@
     "pubDate": "Wed, 09 Dec 2026 05:18:37 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "マイクロソフト社長が警告、AI同士が「人間には理解不能な言語」で対話 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
-    "link": "https://forbesjapan.com/articles/detail/109541",
-    "pubDate": "2026-12-09T04:54:09.000Z"
-  },
-  {
     "site": "Zenn",
-    "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
-    "link": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-    "pubDate": "Wed, 09 Dec 2026 03:14:57 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "Facebook元社員、Facebook暴露本「ケアレス・ピープル」を読む｜小関悠",
-    "link": "https://note.com/youkoseki/n/n3de10ad20a99",
-    "pubDate": "2026-12-09T03:02:36.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
-    "link": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-    "pubDate": "Wed, 09 Dec 2026 01:50:28 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと",
-    "link": "https://zenn.dev/herobushi/articles/bf39dff1d07e9c",
-    "pubDate": "Wed, 09 Dec 2026 01:43:28 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話 - freee Developers Hub",
-    "link": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9",
-    "pubDate": "2026-12-09T01:41:37.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "サンタが皆んなにプレゼントを配るゲームを作ったから遊んでみてね🥰",
-    "link": "https://qiita.com/Gingnose/items/e8e722ae7c3d6c4c303d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-09T00:09:14.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "K8sで数百Podのローリングアップデートを、最悪30分超から約2分に縮めるまでにやったこと全部",
-    "link": "https://zenn.dev/kubell/articles/24ee426fe76eca",
-    "pubDate": "Tue, 08 Dec 2026 23:55:25 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "TLA+とTLC入門：順番によって起きるバグを形式検証で発見する",
-    "link": "https://zenn.dev/polysoft/articles/613da360ca673c",
-    "pubDate": "Tue, 08 Dec 2026 23:00:06 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Go言語+Dockerで家電を自動化してみた",
-    "link": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
-    "pubDate": "Tue, 08 Dec 2026 23:00:06 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "型安全な設定を求めて",
-    "link": "https://qiita.com/touka-io/items/aa30bd1b5ff00fd3f79a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-08T22:11:57.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "AI時代2030、AI前提組織の新しい働き方とは",
-    "link": "https://qiita.com/go_tatsuno/items/8afadf85770c046d4e79?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-08T22:11:49.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "Anthropicが発表した、AIエージェント時代の認可仕様「WAG」とは？ Workload Identityと何が違うのか",
-    "link": "https://qiita.com/minorun365/items/72cfc1c3c877ecf8c911?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-08T19:46:34.000Z"
+    "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+    "link": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+    "pubDate": "Wed, 09 Dec 2026 04:21:58 GMT"
   },
   {
     "site": "Qiita",
@@ -144,22 +156,10 @@
     "pubDate": "2026-12-08T13:21:54.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "最近の自分の開発スタイルについて",
-    "link": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-    "pubDate": "Tue, 08 Dec 2026 12:53:09 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "徳丸本第3版発刊のお知らせ",
     "link": "https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-08T07:13:03.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "シャッフルランチBotを運用して分かった、1行の要件に書かれていない6つの課題",
-    "link": "https://qiita.com/yoshitsuguH/items/3f0a961272b82b43ed24?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-07T22:10:01.000Z"
   },
   {
     "site": "Qiita",
@@ -174,9 +174,9 @@
     "pubDate": "2026-12-07T12:18:23.000Z"
   },
   {
-    "site": "Qiita",
-    "title": "なぜ社内データを全部入れてもAIは使えないのか？ ― PMのための「価値から逆算する」データ整理4ステップ",
-    "link": "https://qiita.com/HironoK/items/7fa11f5f3460798a96e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-06T22:10:58.000Z"
+    "site": "Hatena",
+    "title": "避けて通れない「AI教養」の本　未来とリスクが見える、部長お薦めの9冊",
+    "link": "https://bookplus.nikkei.com/atcl/column/100100571/100800006/",
+    "pubDate": "2026-12-04T07:34:59.000Z"
   }
 ]
