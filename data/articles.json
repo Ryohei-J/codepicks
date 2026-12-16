@@ -1,105 +1,159 @@
 [
   {
+    "site": "Zenn",
+    "title": "AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと",
+    "link": "https://zenn.dev/adwd/articles/a8f2533d6ddfc4",
+    "pubDate": "Wed, 16 Dec 2026 10:04:24 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
+    "link": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+    "pubDate": "2026-12-16T09:47:38.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "E2EをAIに丸投げする前の整備",
+    "link": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+    "pubDate": "2026-12-16T08:26:21.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
+    "link": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
+    "pubDate": "Wed, 16 Dec 2026 07:56:24 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
+    "link": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
+    "pubDate": "Wed, 16 Dec 2026 07:31:41 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場",
+    "link": "https://japan.cnet.com/article/35256459/",
+    "pubDate": "2026-12-16T07:20:03.000Z"
+  },
+  {
     "site": "Qiita",
-    "title": "確信した。「日本人はAIに対する考え方を間違えている」 - Qiita",
-    "link": "https://qiita.com/stella44/items/e477bcd2042477273b66",
-    "pubDate": "2026-12-15T17:46:17.000Z"
+    "title": "今すぐLeanを使ってください - Qiita",
+    "link": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
+    "pubDate": "2026-12-16T07:09:56.000Z"
   },
   {
     "site": "Hatena",
-    "title": "Pull request artifacts are now in public preview",
-    "link": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
-    "pubDate": "2026-12-15T16:43:46.000Z"
+    "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
+    "link": "https://type.jp/et/feature/32323/",
+    "pubDate": "2026-12-16T05:23:29.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+    "link": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+    "pubDate": "Wed, 16 Dec 2026 03:35:27 GMT"
   },
   {
     "site": "Hatena",
-    "title": "今すぐ Lean を使うのをやめてください - cannorin.net",
-    "link": "https://www.cannorin.net/blog/2026-12-16-lean",
-    "pubDate": "2026-12-15T15:39:32.000Z"
+    "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+    "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+    "pubDate": "2026-12-16T03:27:51.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "E2EをAIに丸投げする前の整備",
+    "link": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+    "pubDate": "Wed, 16 Dec 2026 03:00:06 GMT"
   },
   {
     "site": "Hatena",
-    "title": "ターミナルを Rex に移管したら最高すぎた！ | ashunar0",
-    "link": "https://ashunar0.dev/posts/rex-terminal/",
-    "pubDate": "2026-12-15T14:03:45.000Z"
+    "title": "ついに「Muse」がWindows上陸。PCの操作まで任せられる",
+    "link": "https://pc.watch.impress.co.jp/docs/news/2165136.html",
+    "pubDate": "2026-12-16T01:39:02.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+    "link": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+    "pubDate": "Wed, 16 Dec 2026 01:19:45 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "2026年12月現在の Muse の活用状況 - Qiita",
+    "link": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
+    "pubDate": "2026-12-16T01:17:37.000Z"
   },
   {
     "site": "Hatena",
-    "title": "Go Contributions in the LLM Era - The Go Programming Language",
-    "link": "https://go.dev/blog/llm-era",
-    "pubDate": "2026-12-15T12:12:38.000Z"
+    "title": "IT業界で進む淘汰、大手堅調の裏で倒産最多　AIが下請け構造変える - 日本経済新聞",
+    "link": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
+    "pubDate": "2026-12-16T01:00:51.000Z"
   },
   {
     "site": "Zenn",
-    "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
-    "link": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
-    "pubDate": "Tue, 15 Dec 2026 10:41:22 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
-    "link": "https://zenn.dev/bun913/articles/9c90507338f432",
-    "pubDate": "Tue, 15 Dec 2026 09:51:25 GMT"
+    "title": "Go1.28以降は構造体を渡すのが短く書けそう",
+    "link": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
+    "pubDate": "Tue, 15 Dec 2026 23:06:30 GMT"
   },
   {
     "site": "Hatena",
-    "title": "Sonnetで成果を出す設計と実践",
-    "link": "https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen",
-    "pubDate": "2026-12-15T08:16:52.000Z"
+    "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+    "link": "https://www.techno-edge.net/article/2026/12/16/6029.html",
+    "pubDate": "2026-12-15T22:50:44.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "IT業界、案件が枯れてきた。2008年の前夜みたいな空気が漂っている",
-    "link": "https://anond.hatelabo.jp/20261215161418",
-    "pubDate": "2026-12-15T07:31:25.000Z"
+    "site": "Qiita",
+    "title": "AIの進化と、私の退化。― 哲学好きな人事が考える、思考の外部化と人間の主体性",
+    "link": "https://qiita.com/kim-suryeol/items/caa8e53c8da3843834a2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-15T22:14:32.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "AIエージェントの品質評価 ～ここがむずかしいよAIエージェント～",
-    "link": "https://zenn.dev/simplex/articles/f420835fd98a65",
-    "pubDate": "Tue, 15 Dec 2026 06:20:08 GMT"
+    "site": "Qiita",
+    "title": "「AIの反乱」はどうなった？ Moltbookのその後と、AIの集団が昆虫に似ている話",
+    "link": "https://qiita.com/haruty/items/3830526195519a1b8c76?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-15T22:13:54.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
-    "link": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-    "pubDate": "2026-12-15T05:33:00.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長",
-    "link": "https://zenn.dev/wn_engineering/articles/860ac6c7c92239",
-    "pubDate": "Tue, 15 Dec 2026 04:00:06 GMT"
+    "site": "Qiita",
+    "title": "2026年12月現在の Muse の活用状況",
+    "link": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-15T20:16:26.000Z"
   },
   {
     "site": "Zenn",
-    "title": "半年前からCrashlyticsをほぼ開かなくなった話",
-    "link": "https://zenn.dev/kauche/articles/abd42586d7eff0",
-    "pubDate": "Tue, 15 Dec 2026 03:55:18 GMT"
+    "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
+    "link": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
+    "pubDate": "Tue, 15 Dec 2026 15:00:08 GMT"
   },
   {
     "site": "Zenn",
-    "title": "プレゼンテーションの自己紹介に意図を持たせる",
-    "link": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
-    "pubDate": "Tue, 15 Dec 2026 03:00:09 GMT"
+    "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
+    "link": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
+    "pubDate": "Tue, 15 Dec 2026 15:00:06 GMT"
   },
   {
     "site": "Zenn",
-    "title": "Snowflakeデータ分析基盤にdbtでデータコントラクトを実装する#1",
-    "link": "https://zenn.dev/dataheroes/articles/8499a9eb0b1179",
-    "pubDate": "Tue, 15 Dec 2026 02:19:18 GMT"
+    "title": "Unity 7 の ECS for All とその裏側",
+    "link": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
+    "pubDate": "Tue, 15 Dec 2026 15:00:06 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "ExastroのドライランでAnsible Playbookを本番前に安全に確認する手順",
+    "link": "https://qiita.com/Exastro-community/items/058dc819f7f86575ff0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-15T09:09:24.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "テニスを始めて実感した「成長にもフィードバックループが必要」",
+    "link": "https://qiita.com/sa_be/items/796ba4243c3627273b00?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-15T06:20:21.000Z"
   },
   {
     "site": "Qiita",
     "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
     "link": "https://qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-14T23:25:18.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "AIを導入しても、チームはなぜ強くならないのか",
-    "link": "https://qiita.com/KYoshiyama/items/cb733806d0dcc7fa306b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-14T22:12:52.000Z"
   },
   {
     "site": "Qiita",
@@ -115,68 +169,14 @@
   },
   {
     "site": "Qiita",
-    "title": "新規タイトルのリリースに関わって気がついたこと",
-    "link": "https://qiita.com/TakaGame11/items/47c742e331427fe1e553?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-14T22:07:33.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "【OCI】誰でも簡単！Terraformで一からリージョン間RPC接続を構築してみた",
-    "link": "https://qiita.com/m3-kawashima/items/8383c40de165f8dfcb29?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-14T22:04:40.000Z"
+    "title": "技術記事が死んだ今、俺はお前の魂の文章が読みたい",
+    "link": "https://qiita.com/sybtxt/items/8753e0bc4f9f43088ac9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-14T16:18:19.000Z"
   },
   {
     "site": "Qiita",
     "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱",
     "link": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-14T14:27:57.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "ExastroのAIアシスタントでAnsible Playbookを既存部品から組み、レビュー対象を減らす手順",
-    "link": "https://qiita.com/Exastro-community/items/7822178f5caf8476fd7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-14T09:17:51.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "【Claude Code Remote Control】通勤中に働く分身",
-    "link": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
-    "pubDate": "Mon, 14 Dec 2026 06:15:12 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "「チームを守る」つもりが、成長の蓋をしていた 〜EM1年目で気づいた、チームをスケールさせるということ〜 - freee Developers Hub",
-    "link": "https://developers.freee.co.jp/entry/from-protecting-to-stretching-team",
-    "pubDate": "2026-12-14T03:21:54.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
-    "link": "https://zenn.dev/mixi/articles/fca5c82114039e",
-    "pubDate": "Mon, 14 Dec 2026 02:57:04 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "GitHubの設定画面をポチポチする生活から卒業する",
-    "link": "https://zenn.dev/tmknom/articles/repository-configurator",
-    "pubDate": "Mon, 14 Dec 2026 02:52:59 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "ネットワークエンジニア向けの無料ツール集「確認さん」を作った",
-    "link": "https://qiita.com/kakunin_san/items/a720865a5255105cf4ca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-13T08:08:22.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "AIより怖いのは「仕組みを知らずにコードを書く人間」かもしれない話",
-    "link": "https://qiita.com/sapi_kawahara/items/b42527a34e6bbad0036e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-12T22:05:49.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "リクルートのプロダクト開発を支える​ Agentic AI基盤​",
-    "link": "https://speakerdeck.com/recruitengineers/advancing-ai-japan-2026_seki",
-    "pubDate": "2026-12-02T10:38:56.000Z"
   }
 ]
