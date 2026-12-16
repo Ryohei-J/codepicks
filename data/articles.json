@@ -1,21 +1,51 @@
 [
   {
-    "site": "Zenn",
-    "title": "AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと",
-    "link": "https://zenn.dev/adwd/articles/a8f2533d6ddfc4",
-    "pubDate": "Wed, 16 Dec 2026 10:04:24 GMT"
+    "site": "Hatena",
+    "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
+    "link": "https://blog.flatt.tech/entry/redis_cicd_attacked",
+    "pubDate": "2026-12-16T22:49:42.000Z"
   },
   {
     "site": "Hatena",
-    "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
-    "link": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
-    "pubDate": "2026-12-16T09:47:38.000Z"
+    "title": "子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒",
+    "link": "https://togetter.com/li/2784857",
+    "pubDate": "2026-12-16T20:09:38.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "E2EをAIに丸投げする前の整備",
-    "link": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-    "pubDate": "2026-12-16T08:26:21.000Z"
+    "site": "Hatena",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
+    "pubDate": "2026-12-16T19:25:30.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
+    "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
+    "pubDate": "2026-12-16T15:45:27.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "GMOの「お名前.com レンタルサーバー」、ウェブサイト停止3日超え　表示再開のめど示さず",
+    "link": "https://japan.cnet.com/article/35256480/",
+    "pubDate": "2026-12-16T12:05:44.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Redefining the IDE: Intelligence, Delivered Everywhere - The JetBrains Blog",
+    "link": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
+    "pubDate": "2026-12-16T11:50:01.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
+    "link": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
+    "pubDate": "2026-12-16T09:15:31.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "グーグル、AIにパソコン操作をまかせる機能を無料開放　日本も対象に",
+    "link": "https://ascii.jp/elem/000/004/455/4455142/",
+    "pubDate": "2026-12-16T08:14:33.000Z"
   },
   {
     "site": "Zenn",
@@ -31,21 +61,15 @@
   },
   {
     "site": "Hatena",
-    "title": "自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場",
-    "link": "https://japan.cnet.com/article/35256459/",
-    "pubDate": "2026-12-16T07:20:03.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "今すぐLeanを使ってください - Qiita",
-    "link": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
-    "pubDate": "2026-12-16T07:09:56.000Z"
-  },
-  {
-    "site": "Hatena",
     "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
     "link": "https://type.jp/et/feature/32323/",
     "pubDate": "2026-12-16T05:23:29.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "今すぐLeanを使ってください",
+    "link": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-16T04:21:51.000Z"
   },
   {
     "site": "Zenn",
@@ -55,9 +79,9 @@
   },
   {
     "site": "Hatena",
-    "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
-    "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
-    "pubDate": "2026-12-16T03:27:51.000Z"
+    "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog",
+    "link": "https://engineers.ntt.com/entry/202612-chisaka/entry",
+    "pubDate": "2026-12-16T03:25:53.000Z"
   },
   {
     "site": "Zenn",
@@ -66,10 +90,10 @@
     "pubDate": "Wed, 16 Dec 2026 03:00:06 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "ついに「Muse」がWindows上陸。PCの操作まで任せられる",
-    "link": "https://pc.watch.impress.co.jp/docs/news/2165136.html",
-    "pubDate": "2026-12-16T01:39:02.000Z"
+    "site": "Zenn",
+    "title": "一人で1,000PRの大型リリースでも、スピードと質を両立させる開発プロセス",
+    "link": "https://zenn.dev/kauche/articles/kauche-launch-speed-and-quality",
+    "pubDate": "Wed, 16 Dec 2026 03:00:05 GMT"
   },
   {
     "site": "Zenn",
@@ -78,28 +102,10 @@
     "pubDate": "Wed, 16 Dec 2026 01:19:45 GMT"
   },
   {
-    "site": "Qiita",
-    "title": "2026年12月現在の Muse の活用状況 - Qiita",
-    "link": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
-    "pubDate": "2026-12-16T01:17:37.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "IT業界で進む淘汰、大手堅調の裏で倒産最多　AIが下請け構造変える - 日本経済新聞",
-    "link": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
-    "pubDate": "2026-12-16T01:00:51.000Z"
-  },
-  {
     "site": "Zenn",
     "title": "Go1.28以降は構造体を渡すのが短く書けそう",
     "link": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
     "pubDate": "Tue, 15 Dec 2026 23:06:30 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
-    "link": "https://www.techno-edge.net/article/2026/12/16/6029.html",
-    "pubDate": "2026-12-15T22:50:44.000Z"
   },
   {
     "site": "Qiita",
@@ -115,9 +121,21 @@
   },
   {
     "site": "Qiita",
+    "title": "AIテスト設計の運用を広げる前に、レビュー工数の増加を抑えた話",
+    "link": "https://qiita.com/gemmm/items/1b4ca4a6feda116f1326?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-15T22:12:10.000Z"
+  },
+  {
+    "site": "Qiita",
     "title": "2026年12月現在の Muse の活用状況",
     "link": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-15T20:16:26.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
+    "link": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
+    "pubDate": "Tue, 15 Dec 2026 15:38:50 GMT"
   },
   {
     "site": "Zenn",
@@ -130,24 +148,6 @@
     "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
     "link": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
     "pubDate": "Tue, 15 Dec 2026 15:00:06 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Unity 7 の ECS for All とその裏側",
-    "link": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
-    "pubDate": "Tue, 15 Dec 2026 15:00:06 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "ExastroのドライランでAnsible Playbookを本番前に安全に確認する手順",
-    "link": "https://qiita.com/Exastro-community/items/058dc819f7f86575ff0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-15T09:09:24.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "テニスを始めて実感した「成長にもフィードバックループが必要」",
-    "link": "https://qiita.com/sa_be/items/796ba4243c3627273b00?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-15T06:20:21.000Z"
   },
   {
     "site": "Qiita",
