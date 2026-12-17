@@ -1,9 +1,63 @@
 [
   {
     "site": "Hatena",
-    "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
-    "link": "https://blog.flatt.tech/entry/redis_cicd_attacked",
-    "pubDate": "2026-12-16T22:49:42.000Z"
+    "title": "Lambda単体構成からの脱却 ～Step Functionsで作るSaaS連携システムと並列処理～ - ぐるなびをちょっと良くするエンジニアブログ",
+    "link": "https://developers.gnavi.co.jp/entry/lambda-step-functions/",
+    "pubDate": "2026-12-17T03:04:02.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Mac が熱い原因を調べていたら OSS のバグにたどり着いた話 - Speee DEVELOPER BLOG",
+    "link": "https://tech.speee.jp/entry/mac-heat-lima-bug",
+    "pubDate": "2026-12-17T02:37:43.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「PHP」に今月も“致命的”な脆弱性、日本時間17日夜にセキュリティリリースへ／サポート中の全バージョンが対象。「PHP 8.2」は年末でサポート終了",
+    "link": "https://forest.watch.impress.co.jp/docs/news/2165505.html",
+    "pubDate": "2026-12-17T01:27:53.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Google検索、4ページ目以降は「ログイン」必須に？--報告相次ぐ",
+    "link": "https://japan.cnet.com/article/35256499/",
+    "pubDate": "2026-12-16T23:53:36.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委の指導で判明",
+    "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
+    "pubDate": "2026-12-16T23:48:31.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Claudeを駆使し科学論文の信頼性を検証、「実測値」が「乱数」と一致した論文が500本見つかる",
+    "link": "https://japan.cnet.com/article/35256493/",
+    "pubDate": "2026-12-16T23:16:38.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
+    "link": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
+    "pubDate": "Wed, 16 Dec 2026 23:00:07 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Angular Signal Forms でフォーム送信をシンプルに実装",
+    "link": "https://zenn.dev/kohets/articles/cf3a0b66670055",
+    "pubDate": "Wed, 16 Dec 2026 22:00:05 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした",
+    "link": "https://zenn.dev/naokimat/articles/31d156a8b7f3fe",
+    "pubDate": "Wed, 16 Dec 2026 21:35:07 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "今年計算機に使った費用が100万円くらいになってしまった話",
+    "link": "https://zenn.dev/fufufukakaka/articles/1a58f70c776555",
+    "pubDate": "Wed, 16 Dec 2026 20:22:47 GMT"
   },
   {
     "site": "Hatena",
@@ -13,33 +67,21 @@
   },
   {
     "site": "Hatena",
-    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-    "link": "https://blog.cloudflare.com/oidc-workers-bindings/",
-    "pubDate": "2026-12-16T19:25:30.000Z"
-  },
-  {
-    "site": "Hatena",
     "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
     "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
     "pubDate": "2026-12-16T15:45:27.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "GMOの「お名前.com レンタルサーバー」、ウェブサイト停止3日超え　表示再開のめど示さず",
-    "link": "https://japan.cnet.com/article/35256480/",
-    "pubDate": "2026-12-16T12:05:44.000Z"
+    "site": "Zenn",
+    "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
+    "link": "https://zenn.dev/kra8/articles/bc8685bed4e014",
+    "pubDate": "Wed, 16 Dec 2026 13:58:16 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "Redefining the IDE: Intelligence, Delivered Everywhere - The JetBrains Blog",
-    "link": "https://blog.jetbrains.com/blog/2026/12/15/redefining-the-ide-intelligence-delivered-everywhere/",
-    "pubDate": "2026-12-16T11:50:01.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "出力トークンは0円！判定特化AI「Gemini Decision 2」登場",
-    "link": "https://pc.watch.impress.co.jp/docs/news/2165421.html",
-    "pubDate": "2026-12-16T09:15:31.000Z"
+    "site": "Zenn",
+    "title": "AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと",
+    "link": "https://zenn.dev/adwd/articles/a8f2533d6ddfc4",
+    "pubDate": "Wed, 16 Dec 2026 10:04:24 GMT"
   },
   {
     "site": "Hatena",
@@ -49,21 +91,9 @@
   },
   {
     "site": "Zenn",
-    "title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
-    "link": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
-    "pubDate": "Wed, 16 Dec 2026 07:56:24 GMT"
-  },
-  {
-    "site": "Zenn",
     "title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
     "link": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
     "pubDate": "Wed, 16 Dec 2026 07:31:41 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
-    "link": "https://type.jp/et/feature/32323/",
-    "pubDate": "2026-12-16T05:23:29.000Z"
   },
   {
     "site": "Qiita",
@@ -91,21 +121,9 @@
   },
   {
     "site": "Zenn",
-    "title": "一人で1,000PRの大型リリースでも、スピードと質を両立させる開発プロセス",
-    "link": "https://zenn.dev/kauche/articles/kauche-launch-speed-and-quality",
-    "pubDate": "Wed, 16 Dec 2026 03:00:05 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
-    "link": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
-    "pubDate": "Wed, 16 Dec 2026 01:19:45 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Go1.28以降は構造体を渡すのが短く書けそう",
-    "link": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
-    "pubDate": "Tue, 15 Dec 2026 23:06:30 GMT"
+    "title": "私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方",
+    "link": "https://zenn.dev/counterworks/articles/boundboundbound",
+    "pubDate": "Wed, 16 Dec 2026 02:00:05 GMT"
   },
   {
     "site": "Qiita",
@@ -130,24 +148,6 @@
     "title": "2026年12月現在の Muse の活用状況",
     "link": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-15T20:16:26.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
-    "link": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
-    "pubDate": "Tue, 15 Dec 2026 15:38:50 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
-    "link": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
-    "pubDate": "Tue, 15 Dec 2026 15:00:08 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
-    "link": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
-    "pubDate": "Tue, 15 Dec 2026 15:00:06 GMT"
   },
   {
     "site": "Qiita",
