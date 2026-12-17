@@ -1,15 +1,87 @@
 [
   {
     "site": "Hatena",
-    "title": "Lambda単体構成からの脱却 ～Step Functionsで作るSaaS連携システムと並列処理～ - ぐるなびをちょっと良くするエンジニアブログ",
-    "link": "https://developers.gnavi.co.jp/entry/lambda-step-functions/",
-    "pubDate": "2026-12-17T03:04:02.000Z"
+    "title": "盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261217de93195",
+    "pubDate": "2026-12-17T09:17:10.000Z"
   },
   {
     "site": "Hatena",
-    "title": "Mac が熱い原因を調べていたら OSS のバグにたどり着いた話 - Speee DEVELOPER BLOG",
-    "link": "https://tech.speee.jp/entry/mac-heat-lima-bug",
-    "pubDate": "2026-12-17T02:37:43.000Z"
+    "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
+    "link": "https://k-tai.watch.impress.co.jp/docs/news/2165702.html",
+    "pubDate": "2026-12-17T08:07:05.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた - kickflow Tech Blog",
+    "link": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+    "pubDate": "2026-12-17T07:33:15.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AI 時代前後に公開された脆弱性 2 万件ずつ分析してみた",
+    "link": "https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/",
+    "pubDate": "2026-12-17T06:28:40.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AI駆動開発実践ガイドブック",
+    "link": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+    "pubDate": "2026-12-17T06:08:15.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
+    "link": "https://zenn.dev/mattn/articles/64c542ce84e5db",
+    "pubDate": "Thu, 17 Dec 2026 05:46:12 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "自作RDBで学ぶストレージ管理",
+    "link": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+    "pubDate": "Thu, 17 Dec 2026 05:18:08 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "外付けSSDを最大60.1%値下げ、バッファローが価格改定",
+    "link": "https://pc.watch.impress.co.jp/docs/news/2165608.html",
+    "pubDate": "2026-12-17T04:19:06.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します｜デジタル庁",
+    "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+    "pubDate": "2026-12-17T04:05:40.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
+    "link": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+    "pubDate": "Thu, 17 Dec 2026 03:00:09 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
+    "link": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
+    "pubDate": "Thu, 17 Dec 2026 02:48:59 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "GitHub の新機能 PR artifacts を色々試してみた",
+    "link": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
+    "pubDate": "Thu, 17 Dec 2026 01:54:45 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "自分の認知特性にあったアウトプットを探求する",
+    "link": "https://zenn.dev/moshjp/articles/b6963d76f3b190",
+    "pubDate": "Thu, 17 Dec 2026 01:48:48 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "全社セキュリティ組織の設計と配置について - ANDPAD Tech Blog",
+    "link": "https://tech.andpad.co.jp/entry/2026/12/17/100000",
+    "pubDate": "2026-12-17T01:36:14.000Z"
   },
   {
     "site": "Hatena",
@@ -18,28 +90,22 @@
     "pubDate": "2026-12-17T01:27:53.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "Google検索、4ページ目以降は「ログイン」必須に？--報告相次ぐ",
-    "link": "https://japan.cnet.com/article/35256499/",
-    "pubDate": "2026-12-16T23:53:36.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "タイムズカー漏えい、サポート終了フレームワークの脆弱性を4年放置　診断「中」「Low」で後回し　個情委の指導で判明",
-    "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004102/",
-    "pubDate": "2026-12-16T23:48:31.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "Claudeを駆使し科学論文の信頼性を検証、「実測値」が「乱数」と一致した論文が500本見つかる",
-    "link": "https://japan.cnet.com/article/35256493/",
-    "pubDate": "2026-12-16T23:16:38.000Z"
+    "site": "Zenn",
+    "title": "今年使ったGo周りの技術スタック",
+    "link": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+    "pubDate": "Thu, 17 Dec 2026 01:01:59 GMT"
   },
   {
     "site": "Zenn",
     "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
     "link": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
     "pubDate": "Wed, 16 Dec 2026 23:00:07 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
+    "link": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-16T22:06:46.000Z"
   },
   {
     "site": "Zenn",
@@ -49,39 +115,21 @@
   },
   {
     "site": "Zenn",
-    "title": "Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした",
-    "link": "https://zenn.dev/naokimat/articles/31d156a8b7f3fe",
-    "pubDate": "Wed, 16 Dec 2026 21:35:07 GMT"
-  },
-  {
-    "site": "Zenn",
     "title": "今年計算機に使った費用が100万円くらいになってしまった話",
     "link": "https://zenn.dev/fufufukakaka/articles/1a58f70c776555",
     "pubDate": "Wed, 16 Dec 2026 20:22:47 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "子供の頃から水銀が憧れの物質だったので中学生の時に温度計や傾斜スイッチを割ってかき集めていた話…今は家に1900グラムの水銀があるが保存が面倒で処分も面倒",
-    "link": "https://togetter.com/li/2784857",
-    "pubDate": "2026-12-16T20:09:38.000Z"
+    "site": "Qiita",
+    "title": "PR artifacts と Agent Mergeを試した：エージェントが作った PR を、証跡つきでレビューする",
+    "link": "https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-16T15:22:27.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "GitHub、プルリクエストに画像や図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビュー公開",
-    "link": "https://www.publickey1.jp/blog/26/githubpull_request_artifacts.html",
-    "pubDate": "2026-12-16T15:45:27.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
-    "link": "https://zenn.dev/kra8/articles/bc8685bed4e014",
-    "pubDate": "Wed, 16 Dec 2026 13:58:16 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと",
-    "link": "https://zenn.dev/adwd/articles/a8f2533d6ddfc4",
-    "pubDate": "Wed, 16 Dec 2026 10:04:24 GMT"
+    "site": "Qiita",
+    "title": "ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順",
+    "link": "https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-16T10:31:34.000Z"
   },
   {
     "site": "Hatena",
@@ -90,52 +138,10 @@
     "pubDate": "2026-12-16T08:14:33.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
-    "link": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
-    "pubDate": "Wed, 16 Dec 2026 07:31:41 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "今すぐLeanを使ってください",
     "link": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-16T04:21:51.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
-    "link": "https://zenn.dev/bita/articles/5b4537891fd9cb",
-    "pubDate": "Wed, 16 Dec 2026 03:35:27 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった - NTT docomo Business Engineers' Blog",
-    "link": "https://engineers.ntt.com/entry/202612-chisaka/entry",
-    "pubDate": "2026-12-16T03:25:53.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "E2EをAIに丸投げする前の整備",
-    "link": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-    "pubDate": "Wed, 16 Dec 2026 03:00:06 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方",
-    "link": "https://zenn.dev/counterworks/articles/boundboundbound",
-    "pubDate": "Wed, 16 Dec 2026 02:00:05 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "AIの進化と、私の退化。― 哲学好きな人事が考える、思考の外部化と人間の主体性",
-    "link": "https://qiita.com/kim-suryeol/items/caa8e53c8da3843834a2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-15T22:14:32.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "「AIの反乱」はどうなった？ Moltbookのその後と、AIの集団が昆虫に似ている話",
-    "link": "https://qiita.com/haruty/items/3830526195519a1b8c76?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-15T22:13:54.000Z"
   },
   {
     "site": "Qiita",
@@ -163,20 +169,14 @@
   },
   {
     "site": "Qiita",
-    "title": "VIVANT駆動開発",
-    "link": "https://qiita.com/RealFlair/items/be8931f6af7a2791d10f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-14T22:08:28.000Z"
-  },
-  {
-    "site": "Qiita",
     "title": "技術記事が死んだ今、俺はお前の魂の文章が読みたい",
     "link": "https://qiita.com/sybtxt/items/8753e0bc4f9f43088ac9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-14T16:18:19.000Z"
   },
   {
     "site": "Qiita",
-    "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱",
-    "link": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-14T14:27:57.000Z"
+    "title": "人事はGitHubの草を見ているか？",
+    "link": "https://qiita.com/jinjihorihori/items/6d715d6998f1bb425782?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-14T11:14:17.000Z"
   }
 ]
