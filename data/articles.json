@@ -1,9 +1,39 @@
 [
   {
+    "site": "Hatena",
+    "title": "【特集】 SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
+    "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
+    "pubDate": "2026-12-18T00:50:37.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "10年前の「iPhone 7」が女子中高生に人気のワケ　“エモい”写りの正体と「完璧すぎない写真」を求める流れ",
+    "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
+    "pubDate": "2026-12-17T23:15:11.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "Revitを使わずに、IFCをPythonで読んで設備の部材を数えてみる",
+    "link": "https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity",
+    "pubDate": "Thu, 17 Dec 2026 22:49:35 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+    "link": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+    "pubDate": "2026-12-17T16:29:41.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "Cloudflare Workers の OIDC Bindings を試してみる",
     "link": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
     "pubDate": "Thu, 17 Dec 2026 16:26:54 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "ローカルLLMのコーディングエージェントを試してみた",
+    "link": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+    "pubDate": "Thu, 17 Dec 2026 15:00:05 GMT"
   },
   {
     "site": "Zenn",
@@ -19,18 +49,6 @@
   },
   {
     "site": "Hatena",
-    "title": "Rex というターミナルが最高だった",
-    "link": "https://tellme.tokyo/post/2026/12/16/rex/",
-    "pubDate": "2026-12-17T12:44:13.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "「Google Chrome」に搭載されている「Gemini」のスキル機能に3つの新機能／スキルへの参照ファイル追加やチャットでのスキル作成、スキル自動適用が可能に",
-    "link": "https://forest.watch.impress.co.jp/docs/news/2165713.html",
-    "pubDate": "2026-12-17T10:34:52.000Z"
-  },
-  {
-    "site": "Hatena",
     "title": "ヘビメタバンド、死亡率高いパートは「ボーカル」　ギターの1.25倍 - 日本経済新聞",
     "link": "https://www.nikkei.com/article/DGXZQOSG163XL0W6A211C2000000/",
     "pubDate": "2026-12-17T10:12:39.000Z"
@@ -43,33 +61,21 @@
   },
   {
     "site": "Hatena",
-    "title": "盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース",
-    "link": "https://news.web.nhk/newsweb/na/nd-20261217de93195",
-    "pubDate": "2026-12-17T09:17:10.000Z"
+    "title": "なんとかbookで安くてうまい！自作OSテスト環境構築のススメ - /var/log/hikalium",
+    "link": "https://hikalium.hatenablog.jp/entry/2026/12/17/180618",
+    "pubDate": "2026-12-17T09:14:28.000Z"
   },
   {
     "site": "Hatena",
-    "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
-    "link": "https://k-tai.watch.impress.co.jp/docs/news/2165702.html",
-    "pubDate": "2026-12-17T08:07:05.000Z"
+    "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge",
+    "link": "https://www.techno-edge.net/article/2026/12/17/6049.html",
+    "pubDate": "2026-12-17T08:19:20.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services",
-    "link": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
-    "pubDate": "2026-12-17T08:03:11.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀 - Qiita",
-    "link": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778",
-    "pubDate": "2026-12-17T06:36:19.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "AI駆動開発実践ガイドブック",
-    "link": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
-    "pubDate": "2026-12-17T06:08:15.000Z"
+    "site": "Zenn",
+    "title": "自作RDBで学ぶストレージ管理",
+    "link": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+    "pubDate": "2026-12-17T06:46:56.000Z"
   },
   {
     "site": "Zenn",
@@ -84,6 +90,12 @@
     "pubDate": "Thu, 17 Dec 2026 05:18:08 GMT"
   },
   {
+    "site": "Hatena",
+    "title": "e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono",
+    "link": "https://note.com/hideaki_isono/n/n1ac7f7496349",
+    "pubDate": "2026-12-17T03:29:04.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
     "link": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
@@ -91,27 +103,9 @@
   },
   {
     "site": "Zenn",
-    "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
-    "link": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
-    "pubDate": "Thu, 17 Dec 2026 02:48:59 GMT"
-  },
-  {
-    "site": "Zenn",
     "title": "GitHub の新機能 PR artifacts を色々試してみた",
     "link": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
     "pubDate": "Thu, 17 Dec 2026 01:54:45 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "自分の認知特性にあったアウトプットを探求する",
-    "link": "https://zenn.dev/moshjp/articles/b6963d76f3b190",
-    "pubDate": "Thu, 17 Dec 2026 01:48:48 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "Rethinking Claude Code best practices / claude.dev Blog",
-    "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
-    "pubDate": "2026-12-17T01:34:42.000Z"
   },
   {
     "site": "Zenn",
@@ -172,6 +166,12 @@
     "title": "今すぐLeanを使ってください",
     "link": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-16T04:21:51.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "算術テンソル幾何学／AIが切り拓いた数学の新天地｜柴崎（銀河企画；ゲーム開発＋出版社）",
+    "link": "https://note.com/sbskgng/n/ne58067c9181f",
+    "pubDate": "2026-12-16T04:00:27.000Z"
   },
   {
     "site": "Qiita",
