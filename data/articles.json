@@ -1,27 +1,69 @@
 [
   {
+    "site": "Qiita",
+    "title": "Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ",
+    "link": "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-18T16:47:57.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Introducing Gemini Helium",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "pubDate": "2026-12-18T16:42:33.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+    "link": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+    "pubDate": "2026-12-18T13:07:33.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS",
+    "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+    "pubDate": "2026-12-18T11:48:45.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ | NHKニュース",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
+    "pubDate": "2026-12-18T11:33:36.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "置き配後の盗難、原則として宅配業者の補償対象外　国交省が指針",
+    "link": "https://japan.cnet.com/article/35256619/",
+    "pubDate": "2026-12-18T11:14:40.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "Rustでホットリロードを実現する仕組みを追う",
+    "link": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
+    "pubDate": "Fri, 18 Dec 2026 09:40:47 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+    "link": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+    "pubDate": "Fri, 18 Dec 2026 08:40:17 GMT"
+  },
+  {
     "site": "Hatena",
     "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
     "link": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
     "pubDate": "2026-12-18T08:08:13.000Z"
   },
   {
+    "site": "Zenn",
+    "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+    "link": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+    "pubDate": "Fri, 18 Dec 2026 08:03:09 GMT"
+  },
+  {
     "site": "Hatena",
     "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
     "link": "https://ascii.jp/elem/000/004/462/4462158/",
     "pubDate": "2026-12-18T07:42:34.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
-    "link": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
-    "pubDate": "2026-12-18T07:38:26.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "MCP連携の認可はアプリで判定する",
-    "link": "https://zenn.dev/ky_iwanami/articles/agentcore-gateway-cognito-mcp-public",
-    "pubDate": "Fri, 18 Dec 2026 07:21:09 GMT"
   },
   {
     "site": "Qiita",
@@ -31,27 +73,21 @@
   },
   {
     "site": "Hatena",
-    "title": "「Yahoo! JAPAN ID」新規登録時に「LINEアカウント連携」が必要に",
+    "title": "「Yahoo! JAPAN ID」新規登録時のLINEアカウント連携「必須ではない」　LINEヤフーが告知を修正【更新】",
     "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
     "pubDate": "2026-12-18T05:51:27.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる",
-    "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
-    "pubDate": "2026-12-18T05:48:25.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "AI時代でも学び続ける｜すてぃお",
-    "link": "https://note.com/suthio/n/n0d5f1fd7ea09",
-    "pubDate": "2026-12-18T02:41:55.000Z"
+    "site": "Qiita",
+    "title": "Exastroでパラメータだけ差し替えて同じジョブを再実行する手順：設定値が変わってもジョブは作り直さない",
+    "link": "https://qiita.com/Exastro-community/items/85e7ce661d3954a606c7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-18T04:33:35.000Z"
   },
   {
     "site": "Zenn",
-    "title": "WebSocketのマスキングが必要な理由",
-    "link": "https://zenn.dev/chikina/articles/websocket-masking",
-    "pubDate": "Fri, 18 Dec 2026 02:08:03 GMT"
+    "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+    "link": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+    "pubDate": "Fri, 18 Dec 2026 04:25:45 GMT"
   },
   {
     "site": "Zenn",
@@ -72,22 +108,34 @@
     "pubDate": "Fri, 18 Dec 2026 01:46:27 GMT"
   },
   {
+    "site": "Qiita",
+    "title": "Sakana AIは3大AIの海で流れを変えるか ── Sakana CodeをClaude Codeと比べてみた",
+    "link": "https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-18T01:09:18.000Z"
+  },
+  {
     "site": "Zenn",
-    "title": "Snowflake: Inverse Function を使ってみる",
-    "link": "https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a",
-    "pubDate": "Fri, 18 Dec 2026 00:13:19 GMT"
+    "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
+    "link": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
+    "pubDate": "Fri, 18 Dec 2026 01:00:07 GMT"
   },
   {
     "site": "Hatena",
-    "title": "10年前の「iPhone 7」が女子中高生に人気のワケ　“エモい”写りの正体と「完璧すぎない写真」を求める流れ",
-    "link": "https://www.itmedia.co.jp/mobile/articles/2612/18/news030.html",
-    "pubDate": "2026-12-17T23:15:11.000Z"
+    "title": "1Password Autofill Leaked Name, Email & Card Digits",
+    "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+    "pubDate": "2026-12-17T23:03:49.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-    "link": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-    "pubDate": "2026-12-17T22:02:40.000Z"
+    "site": "Qiita",
+    "title": "競馬予測モデルを作ったけど、オッズが強すぎる。昔からこんなに当たってたのか、JRAの40年分を調べてみた",
+    "link": "https://qiita.com/KiNShiR/items/f924218f8d7de641f67d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-17T22:14:12.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "ツムツムスコア上限エラーの原因を振り返る【32bit整数の上限】",
+    "link": "https://qiita.com/mizumu/items/ede402d5f595f61a943b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-17T22:14:12.000Z"
   },
   {
     "site": "Hatena",
@@ -114,64 +162,16 @@
     "pubDate": "Thu, 17 Dec 2026 15:00:05 GMT"
   },
   {
-    "site": "Zenn",
-    "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
-    "link": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-    "pubDate": "Thu, 17 Dec 2026 14:04:30 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "私の結婚披露宴と脅威分析とリスクマネジメント",
-    "link": "https://zenn.dev/usuginu/articles/65cf9d5d3133e3",
-    "pubDate": "Thu, 17 Dec 2026 13:47:35 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順",
     "link": "https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-17T09:44:44.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない　Claude Codeの権限設定例まで収録 | テクノエッジ TechnoEdge",
-    "link": "https://www.techno-edge.net/article/2026/12/17/6049.html",
-    "pubDate": "2026-12-17T08:19:20.000Z"
-  },
-  {
     "site": "Qiita",
     "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
     "link": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-17T07:26:54.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】",
-    "link": "https://qiita.com/harunatotsuka/items/760b07f35c651071b52f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-17T02:59:04.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "【本気で学ぶOCI】無料のBasicか有料のEnhancedか OKEのクラスタの選び方を試してみた",
-    "link": "https://qiita.com/na-tamura/items/2221d68de6bbc396cd6c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T22:08:24.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた",
-    "link": "https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T22:07:30.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "ヘルシープログラマで振り返るエンジニアの健康習慣",
-    "link": "https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T22:05:23.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀",
-    "link": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T07:53:41.000Z"
   },
   {
     "site": "Qiita",
