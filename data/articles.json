@@ -1,9 +1,81 @@
 [
   {
     "site": "Hatena",
-    "title": "【特集】 SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
-    "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
-    "pubDate": "2026-12-18T00:50:37.000Z"
+    "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい　JRE IDによるログインや一部機能が停止中",
+    "link": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+    "pubDate": "2026-12-18T08:08:13.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
+    "link": "https://ascii.jp/elem/000/004/462/4462158/",
+    "pubDate": "2026-12-18T07:42:34.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
+    "link": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
+    "pubDate": "2026-12-18T07:38:26.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "MCP連携の認可はアプリで判定する",
+    "link": "https://zenn.dev/ky_iwanami/articles/agentcore-gateway-cognito-mcp-public",
+    "pubDate": "Fri, 18 Dec 2026 07:21:09 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "食物アレルギーで外食に困ったのでサービスを作ったが、リスクが大きそうで公開を躊躇した話",
+    "link": "https://qiita.com/nagatsuka_sapeet/items/2e3a47da2b8a4e62ed55?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-18T07:08:58.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「Yahoo! JAPAN ID」新規登録時に「LINEアカウント連携」が必要に",
+    "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004184/",
+    "pubDate": "2026-12-18T05:51:27.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "年末年始は「サービスを止める」　相次ぐサイバー攻撃受け「計画停止」広がる",
+    "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004180/",
+    "pubDate": "2026-12-18T05:48:25.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AI時代でも学び続ける｜すてぃお",
+    "link": "https://note.com/suthio/n/n0d5f1fd7ea09",
+    "pubDate": "2026-12-18T02:41:55.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "WebSocketのマスキングが必要な理由",
+    "link": "https://zenn.dev/chikina/articles/websocket-masking",
+    "pubDate": "Fri, 18 Dec 2026 02:08:03 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
+    "link": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+    "pubDate": "Fri, 18 Dec 2026 01:55:42 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
+    "link": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
+    "pubDate": "Fri, 18 Dec 2026 01:54:32 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+    "link": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+    "pubDate": "Fri, 18 Dec 2026 01:46:27 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "Snowflake: Inverse Function を使ってみる",
+    "link": "https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a",
+    "pubDate": "Fri, 18 Dec 2026 00:13:19 GMT"
   },
   {
     "site": "Hatena",
@@ -13,15 +85,21 @@
   },
   {
     "site": "Zenn",
-    "title": "Revitを使わずに、IFCをPythonで読んで設備の部材を数えてみる",
-    "link": "https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity",
-    "pubDate": "Thu, 17 Dec 2026 22:49:35 GMT"
+    "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+    "link": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+    "pubDate": "2026-12-17T22:02:40.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
-    "link": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-    "pubDate": "2026-12-17T16:29:41.000Z"
+    "site": "Hatena",
+    "title": "2026年のローカルLLMまとめ - きしだのHatena",
+    "link": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
+    "pubDate": "2026-12-17T19:44:12.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "GitHub Copilot app の MCP Apps を試す：図・PR フォーム・自作チャートを会話の中で触った",
+    "link": "https://qiita.com/shahin0809/items/6262192e6b4788ef0fd4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-17T18:21:12.000Z"
   },
   {
     "site": "Zenn",
@@ -43,27 +121,15 @@
   },
   {
     "site": "Zenn",
-    "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-    "link": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-    "pubDate": "Thu, 17 Dec 2026 12:46:58 GMT"
+    "title": "私の結婚披露宴と脅威分析とリスクマネジメント",
+    "link": "https://zenn.dev/usuginu/articles/65cf9d5d3133e3",
+    "pubDate": "Thu, 17 Dec 2026 13:47:35 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "ヘビメタバンド、死亡率高いパートは「ボーカル」　ギターの1.25倍 - 日本経済新聞",
-    "link": "https://www.nikkei.com/article/DGXZQOSG163XL0W6A211C2000000/",
-    "pubDate": "2026-12-17T10:12:39.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
-    "link": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
-    "pubDate": "2026-12-17T09:31:31.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "なんとかbookで安くてうまい！自作OSテスト環境構築のススメ - /var/log/hikalium",
-    "link": "https://hikalium.hatenablog.jp/entry/2026/12/17/180618",
-    "pubDate": "2026-12-17T09:14:28.000Z"
+    "site": "Qiita",
+    "title": "ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順",
+    "link": "https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-17T09:44:44.000Z"
   },
   {
     "site": "Hatena",
@@ -72,70 +138,22 @@
     "pubDate": "2026-12-17T08:19:20.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "自作RDBで学ぶストレージ管理",
-    "link": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-    "pubDate": "2026-12-17T06:46:56.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
-    "link": "https://zenn.dev/mattn/articles/64c542ce84e5db",
-    "pubDate": "Thu, 17 Dec 2026 05:46:12 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "自作RDBで学ぶストレージ管理",
-    "link": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-    "pubDate": "Thu, 17 Dec 2026 05:18:08 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono",
-    "link": "https://note.com/hideaki_isono/n/n1ac7f7496349",
-    "pubDate": "2026-12-17T03:29:04.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
-    "link": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-    "pubDate": "Thu, 17 Dec 2026 03:00:09 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "GitHub の新機能 PR artifacts を色々試してみた",
-    "link": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
-    "pubDate": "Thu, 17 Dec 2026 01:54:45 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "今年使ったGo周りの技術スタック",
-    "link": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-    "pubDate": "Thu, 17 Dec 2026 01:01:59 GMT"
+    "site": "Qiita",
+    "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
+    "link": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-17T07:26:54.000Z"
   },
   {
     "site": "Qiita",
-    "title": "エージェンティック・エンジニアリングの時代で「人間がコードを書かなくなる」と気づいてしまったら、これからのチームとリーダーはどう変わってしまうのか、僕なりにAIと考えた上でのやや真面目な結論のようなもの",
-    "link": "https://qiita.com/ussy_k/items/084dbaf07d4429e5b24c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T22:12:02.000Z"
+    "title": "Google Docs API のコメント機能で表記ゆれの指摘を自動化！Apps Script で該当箇所にコメントを付けて、直ったら自動で解決【Google Cloud で業務効率化】",
+    "link": "https://qiita.com/harunatotsuka/items/760b07f35c651071b52f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-17T02:59:04.000Z"
   },
   {
     "site": "Qiita",
-    "title": "ADK で、ツールを自分で選ぶ AI エージェントを作る",
-    "link": "https://qiita.com/tkjaui/items/19084b14eaf5eb15dc2e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T22:11:15.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
-    "link": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T22:10:40.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "【実機検証】Cloud Run sandboxesの隔離性を試す｜AI生成コードを安全に実行",
-    "link": "https://qiita.com/s-kato-iret/items/87e702a135bb5250bd2d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T22:08:53.000Z"
+    "title": "【本気で学ぶOCI】無料のBasicか有料のEnhancedか OKEのクラスタの選び方を試してみた",
+    "link": "https://qiita.com/na-tamura/items/2221d68de6bbc396cd6c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-16T22:08:24.000Z"
   },
   {
     "site": "Qiita",
@@ -145,38 +163,20 @@
   },
   {
     "site": "Qiita",
-    "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
-    "link": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T22:06:46.000Z"
-  },
-  {
-    "site": "Qiita",
     "title": "ヘルシープログラマで振り返るエンジニアの健康習慣",
     "link": "https://qiita.com/evesquare/items/b534b0b4707f65b3ffdf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-16T22:05:23.000Z"
   },
   {
     "site": "Qiita",
-    "title": "ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順",
-    "link": "https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T10:31:34.000Z"
+    "title": "⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀",
+    "link": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-16T07:53:41.000Z"
   },
   {
     "site": "Qiita",
     "title": "今すぐLeanを使ってください",
     "link": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-16T04:21:51.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "算術テンソル幾何学／AIが切り拓いた数学の新天地｜柴崎（銀河企画；ゲーム開発＋出版社）",
-    "link": "https://note.com/sbskgng/n/ne58067c9181f",
-    "pubDate": "2026-12-16T04:00:27.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "確信した。「日本人はAIに対する考え方を間違えている」",
-    "link": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-14T22:10:11.000Z"
   }
 ]
