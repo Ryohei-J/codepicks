@@ -1,21 +1,51 @@
 [
   {
     "site": "Hatena",
+    "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
+    "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+    "pubDate": "2026-12-19T10:05:13.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「史上最大のコンピューター基盤の刷新」が始まった　Anthropicが新言語を公開 - AI新聞",
+    "link": "https://exawizards.com/column/ai-trend/news-12-19-2026/",
+    "pubDate": "2026-12-19T08:10:44.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策",
+    "link": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
+    "pubDate": "2026-12-19T04:57:13.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp",
+    "link": "https://gihyo.jp/article/2026/12/rattle-research-preview",
+    "pubDate": "2026-12-19T04:13:16.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "【Hack】3COINSの「スマホ用サブモニター」を、Mac miniのアクティビティモニタにしてみた | Touch Lab - タッチ ラボ",
+    "link": "https://touchlab.jp/2026/12/3coins-sub-monitor-mac-mini-activity-monitor/",
+    "pubDate": "2026-12-19T03:15:22.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "Unityでニューラルシェーディングを実装してみた",
+    "link": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
+    "pubDate": "Sat, 19 Dec 2026 02:27:36 GMT"
+  },
+  {
+    "site": "Hatena",
     "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
     "link": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
     "pubDate": "2026-12-18T23:15:29.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-    "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-    "pubDate": "2026-12-18T23:06:05.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "GitHub Apps now trust Actions workflows as credentials",
-    "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-    "pubDate": "2026-12-18T19:31:57.000Z"
+    "site": "Qiita",
+    "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
+    "link": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-18T22:06:54.000Z"
   },
   {
     "site": "Qiita",
@@ -30,22 +60,10 @@
     "pubDate": "2026-12-18T16:42:56.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞",
-    "link": "https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/",
-    "pubDate": "2026-12-18T16:01:49.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】",
-    "link": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html",
-    "pubDate": "2026-12-18T10:44:03.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告",
-    "link": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
-    "pubDate": "2026-12-18T10:01:46.000Z"
+    "site": "Zenn",
+    "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
+    "link": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
+    "pubDate": "Fri, 18 Dec 2026 11:38:19 GMT"
   },
   {
     "site": "Zenn",
@@ -66,16 +84,16 @@
     "pubDate": "Fri, 18 Dec 2026 08:03:09 GMT"
   },
   {
-    "site": "Zenn",
-    "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
-    "link": "https://zenn.dev/softbank/articles/8263621ebd895d",
-    "pubDate": "Fri, 18 Dec 2026 07:34:18 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "食物アレルギーで外食に困ったのでサービスを作ったが、リスクが大きそうで公開を躊躇した話",
     "link": "https://qiita.com/nagatsuka_sapeet/items/2e3a47da2b8a4e62ed55?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-18T07:08:58.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate",
+    "link": "https://gadget.phileweb.com/post-140022/",
+    "pubDate": "2026-12-18T06:25:31.000Z"
   },
   {
     "site": "Qiita",
@@ -96,16 +114,22 @@
     "pubDate": "Fri, 18 Dec 2026 03:00:06 GMT"
   },
   {
+    "site": "Qiita",
+    "title": "AI時代の開発に「自分」はいるのか",
+    "link": "https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-18T02:52:46.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "Microsoft Agent Framework のマルチエージェントデザインパターンを Copilot Studio でどこまで組めるか検証してみた",
+    "link": "https://qiita.com/katohiro_fi/items/498ddba770ccae513148?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-18T02:22:15.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
     "link": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
     "pubDate": "Fri, 18 Dec 2026 01:55:42 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
-    "link": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
-    "pubDate": "Fri, 18 Dec 2026 01:54:32 GMT"
   },
   {
     "site": "Zenn",
@@ -126,30 +150,6 @@
     "pubDate": "Fri, 18 Dec 2026 01:00:07 GMT"
   },
   {
-    "site": "Qiita",
-    "title": "競馬予測モデルを作ったけど、オッズが強すぎる。昔からこんなに当たってたのか、JRAの40年分を調べてみた",
-    "link": "https://qiita.com/KiNShiR/items/f924218f8d7de641f67d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-17T22:14:12.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "ツムツムスコア上限エラーの原因を振り返る【32bit整数の上限】",
-    "link": "https://qiita.com/mizumu/items/ede402d5f595f61a943b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-17T22:14:12.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "GitHub Copilot app の MCP Apps を試す：図・PR フォーム・自作チャートを会話の中で触った",
-    "link": "https://qiita.com/shahin0809/items/6262192e6b4788ef0fd4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-17T18:21:12.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
-    "link": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
-    "pubDate": "2026-12-17T14:01:23.000Z"
-  },
-  {
     "site": "Hatena",
     "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
     "link": "https://anond.hatelabo.jp/20261205023035",
@@ -157,9 +157,9 @@
   },
   {
     "site": "Qiita",
-    "title": "ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順",
-    "link": "https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-17T09:44:44.000Z"
+    "title": "戦争アプリ作った【臺海衝突】",
+    "link": "https://qiita.com/yangon/items/dce8ec1e4ce00046413d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-17T08:02:37.000Z"
   },
   {
     "site": "Qiita",
@@ -168,15 +168,15 @@
     "pubDate": "2026-12-17T07:26:54.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog",
-    "link": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
-    "pubDate": "2026-12-16T05:16:13.000Z"
+    "site": "Qiita",
+    "title": "社内ツールを API 化するときに、使いやすさと安全のために設計で考えた4つのこと",
+    "link": "https://qiita.com/omillefeuillebot/items/7c5b1d6543ea545dfbec?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-16T22:05:32.000Z"
   },
   {
-    "site": "Qiita",
-    "title": "今すぐLeanを使ってください",
-    "link": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-16T04:21:51.000Z"
+    "site": "Hatena",
+    "title": "なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO",
+    "link": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
+    "pubDate": "2026-12-15T00:50:52.000Z"
   }
 ]
