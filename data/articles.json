@@ -1,9 +1,27 @@
 [
   {
     "site": "Hatena",
-    "title": "1Password、不正アクセスの調査結果を公表　偽の採用面接が発端、保管庫の流出なし",
-    "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
-    "pubDate": "2026-12-19T10:05:13.000Z"
+    "title": "Leanで証明されたアプリケーションを作りたい | κeenのHappy Hacκing Blog",
+    "link": "https://keens.github.io/blog/2026/12/19/leandeshoumeisaretaapurike_shonwotsukuritai/",
+    "pubDate": "2026-12-19T14:33:10.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AIコスト増大に悩む企業　月90万円、利用制限も（共同通信） - Yahoo!ニュース",
+    "link": "https://news.yahoo.co.jp/articles/f46df089bf0e8e596b100feee963f504c9ed4e98",
+    "pubDate": "2026-12-19T11:08:11.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
+    "link": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+    "pubDate": "2026-12-19T10:41:33.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "エージェンティックAIは、どうやって他のPCに侵入するか?【クローズアップ現代】｜shi3z",
+    "link": "https://note.com/shi3zblog/n/nc89b903e0829",
+    "pubDate": "2026-12-19T09:48:19.000Z"
   },
   {
     "site": "Hatena",
@@ -13,15 +31,21 @@
   },
   {
     "site": "Hatena",
-    "title": "折りたたみスマホは「約3mmの異物」で壊れる？　 国民生活センターの警告とサムスン電子の対策",
-    "link": "https://www.itmedia.co.jp/mobile/articles/2612/19/news001.html",
-    "pubDate": "2026-12-19T04:57:13.000Z"
+    "title": "ニコラ・テスラが100年以上前に発明した「テスラバルブ」で電子の流れを制御することに成功、逆方向の電気抵抗は最大40倍に",
+    "link": "https://gigazine.net/news/20261219-electron-tesla-valve/",
+    "pubDate": "2026-12-19T08:07:43.000Z"
   },
   {
     "site": "Hatena",
-    "title": "Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp",
-    "link": "https://gihyo.jp/article/2026/12/rattle-research-preview",
-    "pubDate": "2026-12-19T04:13:16.000Z"
+    "title": "AWS WAF introduces granular IP category labels for anonymization sources - AWS",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/",
+    "pubDate": "2026-12-19T04:14:31.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "人に見せるREADMEをもっとリッチにしよう",
+    "link": "https://zenn.dev/9me/articles/a56f10b524878f",
+    "pubDate": "Sat, 19 Dec 2026 03:59:45 GMT"
   },
   {
     "site": "Hatena",
@@ -36,12 +60,6 @@
     "pubDate": "Sat, 19 Dec 2026 02:27:36 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
-    "link": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
-    "pubDate": "2026-12-18T23:15:29.000Z"
-  },
-  {
     "site": "Qiita",
     "title": "AIで自分の仕事は速くなった。でもチームの仕事は？",
     "link": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -52,12 +70,6 @@
     "title": "Copilot のクラウドセッションに、自分の skills / custom agents を持ち込めるようになった！使い方と設定方法まとめ",
     "link": "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-18T16:47:57.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "GitHub - anthropics/rattle",
-    "link": "https://github.com/anthropics/rattle",
-    "pubDate": "2026-12-18T16:42:56.000Z"
   },
   {
     "site": "Zenn",
@@ -79,9 +91,21 @@
   },
   {
     "site": "Zenn",
+    "title": "気づいたら会社でも OSS でも落ち穂拾いをしていた",
+    "link": "https://zenn.dev/snaka/articles/5523c6e20c2714",
+    "pubDate": "Fri, 18 Dec 2026 08:18:21 GMT"
+  },
+  {
+    "site": "Zenn",
     "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
     "link": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
     "pubDate": "Fri, 18 Dec 2026 08:03:09 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+    "link": "https://zenn.dev/softbank/articles/8263621ebd895d",
+    "pubDate": "Fri, 18 Dec 2026 07:34:18 GMT"
   },
   {
     "site": "Qiita",
@@ -126,34 +150,10 @@
     "pubDate": "2026-12-18T02:22:15.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
-    "link": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
-    "pubDate": "Fri, 18 Dec 2026 01:55:42 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-    "link": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-    "pubDate": "Fri, 18 Dec 2026 01:46:27 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "Sakana AIは3大AIの海で流れを変えるか ── Sakana CodeをClaude Codeと比べてみた",
     "link": "https://qiita.com/ryunosukefujie/items/51f4e798facae607d3b2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-18T01:09:18.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
-    "link": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
-    "pubDate": "Fri, 18 Dec 2026 01:00:07 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
-    "link": "https://anond.hatelabo.jp/20261205023035",
-    "pubDate": "2026-12-17T13:18:03.000Z"
   },
   {
     "site": "Qiita",
