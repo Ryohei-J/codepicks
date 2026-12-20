@@ -1,9 +1,45 @@
 [
   {
     "site": "Hatena",
-    "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-    "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-    "pubDate": "2026-12-19T23:24:54.000Z"
+    "title": "デスクワークの皆さんにおすすめの趣味 - ちなみに",
+    "link": "https://blog.nishimu.land/entry/2026/12/20/180002",
+    "pubDate": "2026-12-20T09:03:35.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "汚染される検索結果、生成AIが偽ショッピングサイトに誘導　8月までで6千件超",
+    "link": "https://www.sankei.com/article/20261220-X4XDY25EIBMI3NB7NVRQV7PFDM/",
+    "pubDate": "2026-12-20T08:37:03.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "日本語を正しく読む音声合成って何が難しいの？｜Tomoki Koriyama",
+    "link": "https://note.com/hyama5/n/n59d13682c031",
+    "pubDate": "2026-12-20T07:37:23.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "三井住友銀行、iPhone版アプリの更新呼びかけ　前日に数百万円の不正出金報道",
+    "link": "https://japan.cnet.com/article/35256666/",
+    "pubDate": "2026-12-20T04:36:26.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "日本の「分断」狙う中国の認知戦　標的は沖縄、中国製AIもリスクに：朝日新聞",
+    "link": "https://www.asahi.com/articles/ASVCW2TZ4VCWULFA023M.html",
+    "pubDate": "2026-12-20T01:56:59.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「1Password」の情報流出、発端は開発者が応募した偽の採用面接。AIが用いられた形跡も／不正コードは稼働開始から24分でサービスをロールバック、保管庫は無事【やじうまの杜】",
+    "link": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166281.html",
+    "pubDate": "2026-12-19T23:31:45.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "Copilot で業務の「効率」だけでなく「質」を上げられた、私の使い方と感謝を伝えたい",
+    "link": "https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-19T22:08:03.000Z"
   },
   {
     "site": "Hatena",
@@ -12,16 +48,28 @@
     "pubDate": "2026-12-19T18:32:53.000Z"
   },
   {
+    "site": "Qiita",
+    "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
+    "link": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-19T18:28:53.000Z"
+  },
+  {
     "site": "Hatena",
     "title": "知識差で価値を出す仕事がAIにとって代わられ、経験や人間関係、思考力が重要になった結果、夜型やリモートが不利になってきている - きしだのHatena",
     "link": "https://nowokay.hatenablog.com/entry/2026/12/20/003534",
     "pubDate": "2026-12-19T17:57:59.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "SBI系の銀行アプリ、提供先13行すべてが停止　原因はアプリ基盤Volt MXの脆弱性と判明（ビジネス＋IT） - Yahoo!ニュース",
-    "link": "https://news.yahoo.co.jp/articles/d699258b5591e1d69a4db8481a6e1a67b8912dc3",
-    "pubDate": "2026-12-19T15:23:00.000Z"
+    "site": "Qiita",
+    "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+    "link": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-19T16:29:33.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+    "link": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+    "pubDate": "Sat, 19 Dec 2026 13:37:16 GMT"
   },
   {
     "site": "Zenn",
@@ -30,22 +78,16 @@
     "pubDate": "Sat, 19 Dec 2026 12:00:05 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "AgentCore Gatewayで考えるユーザーの権限でのOAuth連携",
-    "link": "https://speakerdeck.com/hironobuiga/20261219-ai-builders-day-agentcore-gateway-oauth",
-    "pubDate": "2026-12-19T11:58:12.000Z"
+    "site": "Zenn",
+    "title": "複数プロジェクトを並行で回すときに意識していたこと",
+    "link": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+    "pubDate": "Sat, 19 Dec 2026 11:41:33 GMT"
   },
   {
     "site": "Qiita",
     "title": "その判断、本当に自分だけで決めて大丈夫？属人化リスクを防ぐ「報連相の仕組み化」",
     "link": "https://qiita.com/ryu_ji_0501/items/b9eea9423afc3077a574?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-19T10:45:15.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "Webアプリにすぐ組み込める小さな音声合成モデルを作りました！",
-    "link": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
-    "pubDate": "2026-12-19T10:41:33.000Z"
   },
   {
     "site": "Qiita",
@@ -97,27 +139,9 @@
   },
   {
     "site": "Qiita",
-    "title": "【ガバメントクラウド】必須適用テンプレート(AWS)を複数のアカウントで一括更新し、適用状況を可視化する",
-    "link": "https://qiita.com/CloudMonkeyV/items/1d6ce2833f17837f6c21?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-19T02:52:12.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "1.PostgreSQLでデータレイク！？2026年現在の状況を確認する",
-    "link": "https://zenn.dev/nttdata_tech/articles/pg-lake-series-01-htap-ltap",
-    "pubDate": "2026-12-19T01:02:07.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "Zero-Copy TCP(io_uring ZCRX)の概要と仕組み - NTT docomo Business Engineers' Blog",
-    "link": "https://engineers.ntt.com/entry/20261219-adventcalender-day19/entry",
-    "pubDate": "2026-12-18T23:03:33.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "猫に加速度センサーを乗せたら、毎秒27回震えていた",
-    "link": "https://qiita.com/LJsteve/items/c79003a1bccdeeadca43?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-18T22:07:21.000Z"
+    "title": "Bobって2種類あんねん ― Microsoft Bob と IBM Bob （Microsoft と IBM のキャラクターの歴史記事）",
+    "link": "https://qiita.com/katohiro_fi/items/3f29b1026220b2ddcb42?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-19T01:40:44.000Z"
   },
   {
     "site": "Qiita",
@@ -144,18 +168,6 @@
     "pubDate": "2026-12-18T12:42:27.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
-    "link": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
-    "pubDate": "Fri, 18 Dec 2026 11:38:19 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
-    "link": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-    "pubDate": "Fri, 18 Dec 2026 08:40:17 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！",
     "link": "https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -163,20 +175,8 @@
   },
   {
     "site": "Qiita",
-    "title": "データで見る Kaggle Expert/Master/GM",
-    "link": "https://qiita.com/Isaka-code/items/0ce503f5bb5fcd2e6cbd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-18T05:58:53.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "AI時代の開発に「自分」はいるのか",
-    "link": "https://qiita.com/s_42/items/2663c9c3fcc8b2245d20?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-18T02:52:46.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
-    "link": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-17T07:26:54.000Z"
+    "title": "セキュリティ対策って何から始めたらいいか",
+    "link": "https://qiita.com/suzuki-y3266/items/b2a8b2b824333f8fcbca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-17T12:40:37.000Z"
   }
 ]
