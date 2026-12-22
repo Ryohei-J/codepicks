@@ -1,9 +1,27 @@
 [
   {
     "site": "Hatena",
+    "title": "My old phone is now the most versatile accessory on my PC desk",
+    "link": "https://www.makeuseof.com/old-phone-most-versatile-accessory-desk/",
+    "pubDate": "2026-12-22T13:39:30.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた | DevelopersIO",
+    "link": "https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/",
+    "pubDate": "2026-12-22T12:06:15.000Z"
+  },
+  {
+    "site": "Hatena",
     "title": "「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい | NHKニュース",
     "link": "https://news.web.nhk/newsweb/na/nd-20261222de95967",
     "pubDate": "2026-12-22T11:58:48.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AIスキル共有サイト「skills.sh」で悪性スキルが大量配布される ～機密データ窃取の恐れ／人気スキルと同じ名称、不自然なインストール数でランキング上位を独占",
+    "link": "https://forest.watch.impress.co.jp/docs/news/2167074.html",
+    "pubDate": "2026-12-22T10:55:19.000Z"
   },
   {
     "site": "Hatena",
@@ -12,28 +30,34 @@
     "pubDate": "2026-12-22T10:15:09.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告（第二報） - はてなの告知",
-    "link": "https://hatena-announce.hatenastaff.com/entry/2026/12/22/173000",
-    "pubDate": "2026-12-22T08:42:52.000Z"
+    "site": "Zenn",
+    "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+    "link": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+    "pubDate": "2026-12-22T09:16:47.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた",
+    "link": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
+    "pubDate": "Tue, 22 Dec 2026 09:00:06 GMT"
   },
   {
     "site": "Hatena",
-    "title": "skills .sh の人気上位を偽スキルが占めた LeaderboardCoup についてまとめてみた - piyolog",
-    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/22/152809",
-    "pubDate": "2026-12-22T06:35:22.000Z"
+    "title": "情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構",
+    "link": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html",
+    "pubDate": "2026-12-22T07:26:21.000Z"
   },
   {
     "site": "Hatena",
-    "title": "経産省とIPA、情報処理技術者試験などの2027年度以降の新制度発表　",
-    "link": "https://internet.watch.impress.co.jp/docs/news/2166911.html",
-    "pubDate": "2026-12-22T05:58:03.000Z"
+    "title": "デザイン・クリエイティブの本質を問われる時代へ。 広告制作・デザイン会社のための 生成AI活用ガイドライン完成 - 公益社団法人 日本広告制作協会(OAC)",
+    "link": "https://www.oac.or.jp/news/6116/",
+    "pubDate": "2026-12-22T06:48:34.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "イーロン・マスクが「Xは投稿の質だけが重要であるべき」と主張してPV数やいいね数など全指標の非表示化を示唆",
-    "link": "https://gigazine.net/news/20261222-x-engagement-score-hiding/",
-    "pubDate": "2026-12-22T04:50:23.000Z"
+    "site": "Zenn",
+    "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
+    "link": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
+    "pubDate": "Tue, 22 Dec 2026 04:00:05 GMT"
   },
   {
     "site": "Zenn",
@@ -51,6 +75,12 @@
     "site": "Zenn",
     "title": "越境が大事っぽいけどむずい",
     "link": "https://zenn.dev/levtech/articles/0795f69b112afd",
+    "pubDate": "Tue, 22 Dec 2026 03:00:05 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+    "link": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
     "pubDate": "Tue, 22 Dec 2026 03:00:05 GMT"
   },
   {
@@ -84,46 +114,28 @@
     "pubDate": "2026-12-22T01:21:36.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "「Muse」同士がつながる「Muse Network」発表、家族や同僚と予定を調整　共有範囲は相手ごとに設定 | テクノエッジ TechnoEdge",
-    "link": "https://www.techno-edge.net/article/2026/12/22/6092.html",
-    "pubDate": "2026-12-22T01:21:25.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "2 年後自分の仕事はもうないかもしれない - kawasin73のブログ",
-    "link": "https://kawasin73.hatenablog.com/entry/2026/12/22/073327",
-    "pubDate": "2026-12-22T01:20:11.000Z"
-  },
-  {
     "site": "Qiita",
     "title": "謝罪（大嘘）ロボット \"御免田礼二\"",
     "link": "https://qiita.com/yhara-222/items/f519eb6049dfc38dc8c0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-22T01:20:05.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "3Dプリンタで、来年は現実にデプロイしよう",
-    "link": "https://zenn.dev/lincwell_inc/articles/019bb18317f9d6",
-    "pubDate": "Tue, 22 Dec 2026 00:00:09 GMT"
+    "site": "Qiita",
+    "title": "セキュリティをよく知らなかった私が、PHPの重大な脆弱性「PHP2Shell」から学んだこと",
+    "link": "https://qiita.com/le_thi_hang/items/1111eafff399a87d34c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-22T00:17:43.000Z"
   },
   {
     "site": "Hatena",
-    "title": "「IQが30違うと会話が成り立たない」は本当か",
-    "link": "https://blog.tinect.jp/?p=91686",
-    "pubDate": "2026-12-21T23:34:54.000Z"
+    "title": "AWS Ops Agentに障害の初動調査を任せたら10倍速くなった話 - NTT docomo Business Engineers' Blog",
+    "link": "https://engineers.ntt.com/entry/202612-adventcalender-day22-aiops-monitoring/entry",
+    "pubDate": "2026-12-21T23:03:53.000Z"
   },
   {
     "site": "Zenn",
     "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
     "link": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
     "pubDate": "Mon, 21 Dec 2026 23:00:51 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
-    "link": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-    "pubDate": "Mon, 21 Dec 2026 22:56:18 GMT"
   },
   {
     "site": "Qiita",
@@ -138,12 +150,6 @@
     "pubDate": "2026-12-21T18:45:26.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "止まらないプログレスバーの作り方",
-    "link": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
-    "pubDate": "Mon, 21 Dec 2026 15:00:07 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "なぜJetpack ComposeじゃなくViewなのか",
     "link": "https://qiita.com/Yuk4N/items/afd2c8d93490358552bd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -151,15 +157,9 @@
   },
   {
     "site": "Qiita",
-    "title": "【OCI】東京⇔大阪の遅延は約8.7ms！RPCでつないで公式ダッシュボードと比べてみた",
-    "link": "https://qiita.com/KyoyaNishida/items/0e5c5ce7046fd46463aa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-21T13:21:30.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "AIにハーネスが必要なら、人間にも必要だ──2年目エンジニアのデスク環境紹介",
-    "link": "https://qiita.com/Daddy_Daddy/items/1a04a37536fbec66e72b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-21T10:22:17.000Z"
+    "title": "AI初心者の中級SEがカバレッジ100%目指して単体テストコードを生成する",
+    "link": "https://qiita.com/nozara/items/5774e2a5976b815541b1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-21T09:19:24.000Z"
   },
   {
     "site": "Qiita",
