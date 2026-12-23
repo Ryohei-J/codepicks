@@ -1,21 +1,81 @@
 [
   {
     "site": "Hatena",
-    "title": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く　因果関係は不明",
+    "title": "【速報】ジャックスで免許証やマイナカード画像流出",
+    "link": "https://www.47news.jp/15423359.html",
+    "pubDate": "2026-12-23T12:09:16.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "メタフレームワークと Hono",
+    "link": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
+    "pubDate": "Wed, 23 Dec 2026 08:54:25 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
+    "link": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
+    "pubDate": "2026-12-23T07:22:47.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "その処理 wasm で書く？ JS で書く？",
+    "link": "https://zenn.dev/progate/articles/when-to-use-wasm",
+    "pubDate": "Wed, 23 Dec 2026 07:14:35 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!",
+    "link": "https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
+    "pubDate": "2026-12-23T06:25:16.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報",
+    "link": "https://news.ltn.com.tw/news/world/breakingnews/5680503",
+    "pubDate": "2026-12-23T05:30:24.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "Google Cloud の FDE について紹介",
+    "link": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+    "pubDate": "Wed, 23 Dec 2026 04:22:47 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く　因果は断定できず",
     "link": "https://japan.cnet.com/article/35256826/",
     "pubDate": "2026-12-23T04:17:55.000Z"
   },
   {
     "site": "Hatena",
-    "title": "年末年始の不正アクセス防止を理由とするサービス計画停止についてまとめてみた - piyolog",
-    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/23/103620",
-    "pubDate": "2026-12-23T01:43:18.000Z"
+    "title": "AI時代のキャリア戦略はスペシャリストかジェネラリストか｜u",
+    "link": "https://note.com/usakurai/n/nd0c96e338cf8",
+    "pubDate": "2026-12-23T04:03:34.000Z"
   },
   {
     "site": "Hatena",
-    "title": "QAの判断を全案件に届けるために。依頼ベースを抜け出し、ループエンジニアリングで自動テストのループをAIに回させた半年間 - Tabelog Tech Blog",
-    "link": "https://tech-blog.tabelog.com/entry/advent-calendar-20261223",
-    "pubDate": "2026-12-23T00:32:44.000Z"
+    "title": "さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI",
+    "link": "https://note.com/ikora/n/n690011fc49a1",
+    "pubDate": "2026-12-23T03:43:39.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？ - Qiita",
+    "link": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
+    "pubDate": "2026-12-23T02:40:55.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
+    "link": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-23T02:22:56.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ",
+    "link": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
+    "pubDate": "2026-12-23T00:37:55.000Z"
   },
   {
     "site": "Hatena",
@@ -24,22 +84,34 @@
     "pubDate": "2026-12-22T23:47:57.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "【PC短評】 5.5型タッチ液晶&バッテリ内蔵でケーブル不要のミニPC「TENKU PICO 5」",
-    "link": "https://pc.watch.impress.co.jp/docs/column/short-review/2167013.html",
-    "pubDate": "2026-12-22T21:18:00.000Z"
+    "site": "Zenn",
+    "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
+    "link": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
+    "pubDate": "Tue, 22 Dec 2026 22:53:52 GMT"
   },
   {
     "site": "Qiita",
-    "title": "究極のDocker代替コンテナ環境を求めて - Qiita",
-    "link": "https://qiita.com/shibukawa/items/b11cd590952783b2b04a",
-    "pubDate": "2026-12-22T16:02:41.000Z"
+    "title": "AI年表2026",
+    "link": "https://qiita.com/shinnosuke_takami/items/562185b04f6402886e8e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-22T22:09:30.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた | DevelopersIO",
-    "link": "https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/",
-    "pubDate": "2026-12-22T12:06:15.000Z"
+    "site": "Qiita",
+    "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト",
+    "link": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-22T15:33:54.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "Playwright でテスト中のURL遷移をfixtureで監視するには",
+    "link": "https://qiita.com/miyakawa38/items/6002e1b9a20a78294b1e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-22T10:53:17.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
+    "link": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
+    "pubDate": "Tue, 22 Dec 2026 10:02:54 GMT"
   },
   {
     "site": "Zenn",
@@ -54,76 +126,34 @@
     "pubDate": "Tue, 22 Dec 2026 09:00:06 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "さよなら Dev Containers｜TechRacho by BPS株式会社",
-    "link": "https://techracho.bpsinc.jp/sakahara-shintaro/2026_12_22/163344",
-    "pubDate": "2026-12-22T08:46:35.000Z"
+    "site": "Zenn",
+    "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
+    "link": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
+    "pubDate": "Tue, 22 Dec 2026 07:37:36 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "情報処理技術者試験及び情報処理安全確保支援士試験 2027年度以降の試験制度について | 試験情報 | IPA 独立行政法人 情報処理推進機構",
-    "link": "https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html",
-    "pubDate": "2026-12-22T07:26:21.000Z"
+    "site": "Qiita",
+    "title": "【New Relic】わざと暴走させたBedrockに4分で気づけた！直すとコストは約91%減",
+    "link": "https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-22T05:53:32.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "デザイン・クリエイティブの本質を問われる時代へ。 広告制作・デザイン会社のための 生成AI活用ガイドライン完成 - 公益社団法人 日本広告制作協会(OAC)",
-    "link": "https://www.oac.or.jp/news/6116/",
-    "pubDate": "2026-12-22T06:48:34.000Z"
+    "site": "Qiita",
+    "title": "ExastroのAIアシスタントに任せたAnsible Playbookを画面から緊急停止する仕組み",
+    "link": "https://qiita.com/Exastro-community/items/45348f27084ce7543656?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-22T05:12:38.000Z"
   },
   {
     "site": "Zenn",
-    "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
-    "link": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
-    "pubDate": "Tue, 22 Dec 2026 04:00:05 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Web 標準動向 2026年12月版",
-    "link": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202612",
-    "pubDate": "Tue, 22 Dec 2026 03:16:03 GMT"
+    "title": "Velo by Wix入門",
+    "link": "https://zenn.dev/niibori/books/velobywix-beginner-book-0000",
+    "pubDate": "Tue, 22 Dec 2026 04:32:01 GMT"
   },
   {
     "site": "Zenn",
     "title": "PdMのロールを担いたいエンジニアがやるべきこと",
     "link": "https://zenn.dev/my_vision/articles/62811e649f3912",
     "pubDate": "Tue, 22 Dec 2026 03:05:48 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
-    "link": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
-    "pubDate": "Tue, 22 Dec 2026 03:00:05 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
-    "link": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
-    "pubDate": "Tue, 22 Dec 2026 03:00:05 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "越境が大事っぽいけどむずい",
-    "link": "https://zenn.dev/levtech/articles/0795f69b112afd",
-    "pubDate": "Tue, 22 Dec 2026 03:00:05 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
-    "link": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-    "pubDate": "Tue, 22 Dec 2026 02:00:05 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "開発パイプラインと内製コーディングエージェントの現在",
-    "link": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-    "pubDate": "Tue, 22 Dec 2026 01:51:59 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "AIに任せる権利は、説明できた分だけ。「新人AI制御教育ハーネス」を配られた新人が伝えたいこと",
-    "link": "https://qiita.com/yuna_s25/items/225cacf25d08952c6ebd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-22T01:21:36.000Z"
   },
   {
     "site": "Qiita",
@@ -133,39 +163,9 @@
   },
   {
     "site": "Qiita",
-    "title": "セキュリティをよく知らなかった私が、PHPの重大な脆弱性「PHP2Shell」から学んだこと",
-    "link": "https://qiita.com/le_thi_hang/items/1111eafff399a87d34c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-22T00:17:43.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "Claude Codeで毎週1〜2分の機能説明動画を作っている話",
-    "link": "https://qiita.com/subaru__sato/items/8e2c9e76153dced4b703?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-21T22:07:22.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "短命トークンの流れ：GitHub CLI 2.108 の gh auth login を expiring credentials に切り替える",
-    "link": "https://qiita.com/shahin0809/items/1ad4f0eab64de277d988?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-21T18:45:26.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "なぜJetpack ComposeじゃなくViewなのか",
-    "link": "https://qiita.com/Yuk4N/items/afd2c8d93490358552bd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-21T14:15:56.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "AI初心者の中級SEがカバレッジ100%目指して単体テストコードを生成する",
-    "link": "https://qiita.com/nozara/items/5774e2a5976b815541b1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-21T09:19:24.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "Exastroの実行履歴から投入データ・実行結果・ログを取り出し、監査証跡にする手順",
-    "link": "https://qiita.com/Exastro-community/items/1c233436c964e435c2b3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-21T07:06:43.000Z"
+    "title": "GitHub Copilotのエージェント・スキルを作って分かった、大切なこと",
+    "link": "https://qiita.com/Ai-Fukiharu/items/cde254b9f120199788ba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-21T22:07:27.000Z"
   },
   {
     "site": "Qiita",
