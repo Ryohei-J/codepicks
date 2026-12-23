@@ -1,15 +1,57 @@
 [
   {
+    "site": "Zenn",
+    "title": "PNG デコーダーを作って画像について考える",
+    "link": "https://zenn.dev/neet/articles/dcb479c6d0fd40",
+    "pubDate": "Wed, 23 Dec 2026 15:00:49 GMT"
+  },
+  {
     "site": "Hatena",
-    "title": "【速報】ジャックスで免許証やマイナカード画像流出",
-    "link": "https://www.47news.jp/15423359.html",
-    "pubDate": "2026-12-23T12:09:16.000Z"
+    "title": "Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ - OPTiM TECH BLOG",
+    "link": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
+    "pubDate": "2026-12-23T14:40:29.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証 - NTT WEST Engineers' Blog",
+    "link": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+    "pubDate": "2026-12-23T14:14:57.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Anthropic、すでに社内AIの制御が難しくなっている恐れ　METRが指摘",
+    "link": "https://japan.cnet.com/article/35256899/",
+    "pubDate": "2026-12-23T12:56:21.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて",
+    "link": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
+    "pubDate": "2026-12-23T11:46:40.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "ヨドバシ、公式メールに「公式ロゴマーク」　“本物”がひと目でわかる",
+    "link": "https://www.watch.impress.co.jp/docs/news/2167470.html",
+    "pubDate": "2026-12-23T11:25:10.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+    "link": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+    "pubDate": "Wed, 23 Dec 2026 09:00:07 GMT"
   },
   {
     "site": "Zenn",
     "title": "メタフレームワークと Hono",
     "link": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
     "pubDate": "Wed, 23 Dec 2026 08:54:25 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "18階建て木造ビル「日本橋&forest」、外も中も木質感にあふれていた",
+    "link": "https://www.watch.impress.co.jp/docs/news/2167367.html",
+    "pubDate": "2026-12-23T08:33:50.000Z"
   },
   {
     "site": "Hatena",
@@ -36,34 +78,22 @@
     "pubDate": "2026-12-23T05:30:24.000Z"
   },
   {
+    "site": "Qiita",
+    "title": "正解がないなんて、と思っていたけど",
+    "link": "https://qiita.com/kaz--sa/items/8d2a2725e68023c8fccf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-23T05:13:51.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "Google Cloud の FDE について紹介",
     "link": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
     "pubDate": "Wed, 23 Dec 2026 04:22:47 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "文章の要約にAIをほとんど使わない生徒、ほぼ毎日使う生徒より読解力で平均60点高く　因果は断定できず",
-    "link": "https://japan.cnet.com/article/35256826/",
-    "pubDate": "2026-12-23T04:17:55.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "AI時代のキャリア戦略はスペシャリストかジェネラリストか｜u",
-    "link": "https://note.com/usakurai/n/nd0c96e338cf8",
-    "pubDate": "2026-12-23T04:03:34.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "さてエンジニアというものが吹っ飛んだわけだが｜だいち | GENSHI AI",
-    "link": "https://note.com/ikora/n/n690011fc49a1",
-    "pubDate": "2026-12-23T03:43:39.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？ - Qiita",
-    "link": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
-    "pubDate": "2026-12-23T02:40:55.000Z"
+    "site": "Zenn",
+    "title": "git worktree friendly なローカル開発環境を構築した話",
+    "link": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+    "pubDate": "Wed, 23 Dec 2026 04:00:18 GMT"
   },
   {
     "site": "Qiita",
@@ -78,10 +108,10 @@
     "pubDate": "2026-12-23T00:37:55.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない - AUTOMATON",
-    "link": "https://automaton-media.com/articles/newsjp/20261223-486541/",
-    "pubDate": "2026-12-22T23:47:57.000Z"
+    "site": "Qiita",
+    "title": "開発以外でバリューを出す",
+    "link": "https://qiita.com/hikarunwwwwwwwwwwwwwwww/items/45b3ebffb97b6cfc0f46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-22T23:22:47.000Z"
   },
   {
     "site": "Zenn",
@@ -103,9 +133,21 @@
   },
   {
     "site": "Qiita",
+    "title": "社会人になっても勉強のやり方を教わっている話",
+    "link": "https://qiita.com/n0gu/items/be15bf4761d4e8e35556?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-22T12:49:40.000Z"
+  },
+  {
+    "site": "Qiita",
     "title": "Playwright でテスト中のURL遷移をfixtureで監視するには",
     "link": "https://qiita.com/miyakawa38/items/6002e1b9a20a78294b1e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-22T10:53:17.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
+    "link": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
+    "pubDate": "Tue, 22 Dec 2026 10:31:58 GMT"
   },
   {
     "site": "Zenn",
@@ -120,52 +162,10 @@
     "pubDate": "Tue, 22 Dec 2026 09:10:40 GMT"
   },
   {
-    "site": "Zenn",
-    "title": "AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた",
-    "link": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
-    "pubDate": "Tue, 22 Dec 2026 09:00:06 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
-    "link": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
-    "pubDate": "Tue, 22 Dec 2026 07:37:36 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "【New Relic】わざと暴走させたBedrockに4分で気づけた！直すとコストは約91%減",
-    "link": "https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-22T05:53:32.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "ExastroのAIアシスタントに任せたAnsible Playbookを画面から緊急停止する仕組み",
-    "link": "https://qiita.com/Exastro-community/items/45348f27084ce7543656?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-22T05:12:38.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "Velo by Wix入門",
-    "link": "https://zenn.dev/niibori/books/velobywix-beginner-book-0000",
-    "pubDate": "Tue, 22 Dec 2026 04:32:01 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "PdMのロールを担いたいエンジニアがやるべきこと",
-    "link": "https://zenn.dev/my_vision/articles/62811e649f3912",
-    "pubDate": "Tue, 22 Dec 2026 03:05:48 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "謝罪（大嘘）ロボット \"御免田礼二\"",
     "link": "https://qiita.com/yhara-222/items/f519eb6049dfc38dc8c0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-22T01:20:05.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "GitHub Copilotのエージェント・スキルを作って分かった、大切なこと",
-    "link": "https://qiita.com/Ai-Fukiharu/items/cde254b9f120199788ba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-21T22:07:27.000Z"
   },
   {
     "site": "Qiita",
