@@ -1,9 +1,45 @@
 [
   {
+    "site": "Hatena",
+    "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG",
+    "link": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+    "pubDate": "2026-12-24T02:40:41.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
+    "link": "https://tech.iimon.co.jp/entry/2026/12/24",
+    "pubDate": "2026-12-24T01:47:51.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
+    "link": "https://levtech.jp/media/detail_999/",
+    "pubDate": "2026-12-24T01:22:33.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
+    "link": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+    "pubDate": "2026-12-24T01:01:12.000Z"
+  },
+  {
     "site": "Zenn",
-    "title": "PNG デコーダーを作って画像について考える",
-    "link": "https://zenn.dev/neet/articles/dcb479c6d0fd40",
-    "pubDate": "Wed, 23 Dec 2026 15:00:49 GMT"
+    "title": "なぜ正本という表現は好ましくないか",
+    "link": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
+    "pubDate": "2026-12-24T00:27:42.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "ドスパラ、727万人超の個人情報流出か　銀行口座情報も",
+    "link": "https://japan.cnet.com/article/35256902/",
+    "pubDate": "2026-12-23T22:45:05.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "暗黙知をAIで言語化する",
+    "link": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+    "pubDate": "Wed, 23 Dec 2026 15:00:06 GMT"
   },
   {
     "site": "Hatena",
@@ -19,21 +55,15 @@
   },
   {
     "site": "Hatena",
-    "title": "Anthropic、すでに社内AIの制御が難しくなっている恐れ　METRが指摘",
-    "link": "https://japan.cnet.com/article/35256899/",
-    "pubDate": "2026-12-23T12:56:21.000Z"
-  },
-  {
-    "site": "Hatena",
     "title": "生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて",
     "link": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
     "pubDate": "2026-12-23T11:46:40.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "ヨドバシ、公式メールに「公式ロゴマーク」　“本物”がひと目でわかる",
-    "link": "https://www.watch.impress.co.jp/docs/news/2167470.html",
-    "pubDate": "2026-12-23T11:25:10.000Z"
+    "site": "Zenn",
+    "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+    "link": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+    "pubDate": "Wed, 23 Dec 2026 09:00:08 GMT"
   },
   {
     "site": "Zenn",
@@ -49,33 +79,15 @@
   },
   {
     "site": "Hatena",
-    "title": "18階建て木造ビル「日本橋&forest」、外も中も木質感にあふれていた",
-    "link": "https://www.watch.impress.co.jp/docs/news/2167367.html",
-    "pubDate": "2026-12-23T08:33:50.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "急成長の「Muse」、気になるマネタイズは後回し。Metaが語った日本戦略",
-    "link": "https://pc.watch.impress.co.jp/docs/news/2167342.html",
-    "pubDate": "2026-12-23T07:22:47.000Z"
+    "title": "人型ロボット400台が24時間ひたすら皿洗いする施設　米企業が公開--その目的とは",
+    "link": "https://japan.cnet.com/article/35256868/",
+    "pubDate": "2026-12-23T08:19:35.000Z"
   },
   {
     "site": "Zenn",
     "title": "その処理 wasm で書く？ JS で書く？",
     "link": "https://zenn.dev/progate/articles/when-to-use-wasm",
     "pubDate": "Wed, 23 Dec 2026 07:14:35 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "GMO「お名前.com」、全サーバー再開の翌日にまた不正アクセス。パスワード流出のおそれ - すまほん!!",
-    "link": "https://smhn.info/202612-onamae-sd-plan-unauthorized-access-password-reset",
-    "pubDate": "2026-12-23T06:25:16.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "AI毛澤東大跳〈INMU KING〉 遭中國全面封殺 - 國際 - 自由時報電子報",
-    "link": "https://news.ltn.com.tw/news/world/breakingnews/5680503",
-    "pubDate": "2026-12-23T05:30:24.000Z"
   },
   {
     "site": "Qiita",
@@ -102,10 +114,10 @@
     "pubDate": "2026-12-23T02:22:56.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "インフラエンジニアのためのCloudflare入門 - ネットワールド らぼ",
-    "link": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
-    "pubDate": "2026-12-23T00:37:55.000Z"
+    "site": "Zenn",
+    "title": "AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜",
+    "link": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
+    "pubDate": "Wed, 23 Dec 2026 01:00:07 GMT"
   },
   {
     "site": "Qiita",
@@ -145,21 +157,9 @@
   },
   {
     "site": "Zenn",
-    "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
-    "link": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
-    "pubDate": "Tue, 22 Dec 2026 10:31:58 GMT"
-  },
-  {
-    "site": "Zenn",
     "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
     "link": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
     "pubDate": "Tue, 22 Dec 2026 10:02:54 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "さようならRails",
-    "link": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-    "pubDate": "Tue, 22 Dec 2026 09:10:40 GMT"
   },
   {
     "site": "Qiita",
