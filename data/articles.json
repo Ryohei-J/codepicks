@@ -1,15 +1,57 @@
 [
   {
     "site": "Hatena",
+    "title": "客「ソースコードというのは何文字あるんですか？」エンジニア「20万字くらいですかね」客「うちのライター単価は0.5%/文字なので、このシステムの適正価格は10万円ですね」",
+    "link": "https://togetter.com/li/2789654",
+    "pubDate": "2026-12-25T20:03:09.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "プロと読み解くRuby 4.1 NEWS - STORES Product Blog",
+    "link": "https://product.st.inc/entry/2026/12/25/232243",
+    "pubDate": "2026-12-25T15:53:52.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ",
+    "link": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
+    "pubDate": "2026-12-25T15:08:20.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "モンスト DB の Aurora 移行奮闘記",
+    "link": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+    "pubDate": "2026-12-25T14:00:44.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者",
+    "link": "https://note.com/min10green/n/nb10d9584369b",
+    "pubDate": "2026-12-25T12:00:39.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
+    "link": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
+    "pubDate": "2026-12-25T10:38:44.000Z"
+  },
+  {
+    "site": "Hatena",
     "title": "【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット",
     "link": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
     "pubDate": "2026-12-25T08:58:27.000Z"
   },
   {
     "site": "Hatena",
-    "title": "株式会社ディーエイチシーの翻訳・通訳事業を、事業譲渡の形で承継いたしました - 翻訳とマニュアル、防衛技術文書製作・ホンヤク出版社",
-    "link": "https://www.honyaku-shuppan-sha.co.jp/news/805/",
-    "pubDate": "2026-12-25T08:53:42.000Z"
+    "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か - AUTOMATON",
+    "link": "https://automaton-media.com/articles/newsjp/20261225-487147/",
+    "pubDate": "2026-12-25T08:26:12.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+    "link": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+    "pubDate": "Fri, 25 Dec 2026 07:41:16 GMT"
   },
   {
     "site": "Zenn",
@@ -18,10 +60,10 @@
     "pubDate": "Fri, 25 Dec 2026 07:01:38 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "BFFに頼らずセキュアにAccess Tokenを管理したい - クロスマート Tech Blog",
-    "link": "https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138",
-    "pubDate": "2026-12-25T06:03:09.000Z"
+    "site": "Qiita",
+    "title": "AIエージェントにインフラの構築・運用を安全に任せる手順：ExastroのAIアシスタントとAnsibleで実行前・実行中・実行後の統制を確かめる",
+    "link": "https://qiita.com/Exastro-community/items/9cb749ebbb94cb30c68b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-25T06:35:30.000Z"
   },
   {
     "site": "Zenn",
@@ -31,39 +73,9 @@
   },
   {
     "site": "Hatena",
-    "title": "なぜテスト環境に「本番データ」が？　楽天証券、プロがあきれた「3つの侵入ルート」",
-    "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004391/",
-    "pubDate": "2026-12-25T05:06:11.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "マイナンバー含む30万人分情報漏洩か　マイナポータル不正アクセス - 日本経済新聞",
-    "link": "https://www.nikkei.com/article/DGXZQOUA253Z60V21C26A2000000/",
-    "pubDate": "2026-12-25T04:53:00.000Z"
-  },
-  {
-    "site": "Hatena",
     "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか | NHKニュース",
     "link": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
     "pubDate": "2026-12-25T04:41:36.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "セカスト通販、クレカ情報5.4万件漏えい　全ケタ＋セキュリティコードも　ログに6カ月間記録「適切でなかった」",
-    "link": "https://www.itmedia.co.jp/news/article/2612/25/2000004406/",
-    "pubDate": "2026-12-25T03:59:08.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "セカンドストリートで5万4059件の情報漏えい　カード番号全桁やセキュリティコードがログに残存",
-    "link": "https://ascii.jp/elem/000/004/464/4464342/",
-    "pubDate": "2026-12-25T03:54:38.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "僕もAIも高速なコードを書く | gihyo.jp",
-    "link": "https://gihyo.jp/article/2026/12/human-and-ai-high-speed-coding",
-    "pubDate": "2026-12-25T03:45:18.000Z"
   },
   {
     "site": "Hatena",
@@ -90,10 +102,28 @@
     "pubDate": "Fri, 25 Dec 2026 01:06:59 GMT"
   },
   {
+    "site": "Qiita",
+    "title": "Slackの通知がここまで変わる。文字だけのメッセージを、Block Kitで表とボタン付きに作り直してみた",
+    "link": "https://qiita.com/sakakitani/items/1bb394fa53b15b60572a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-25T01:03:14.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
     "link": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
     "pubDate": "Thu, 24 Dec 2026 23:38:58 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "新卒2年目、決められない私が「判断」について考えたこと",
+    "link": "https://qiita.com/futomaru/items/0c03e518537d512d8212?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-24T22:09:23.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "【本気で学ぶOCI】結局OCIはどんなときに選べばいいの？",
+    "link": "https://qiita.com/na-tamura/items/3182c7ee5e4f18114879?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-24T22:08:45.000Z"
   },
   {
     "site": "Qiita",
@@ -106,18 +136,6 @@
     "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
     "link": "https://zenn.dev/mattn/articles/162d0bfd272384",
     "pubDate": "Thu, 24 Dec 2026 15:00:06 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
-    "link": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-24T13:51:01.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "ExastroのAIアシスタントで脆弱性パッチを適用する手順：組織で決めた事前確認・本処理・事後確認を1本のジョブフローで流す",
-    "link": "https://qiita.com/Exastro-community/items/60db0df888131af78b0d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-24T12:36:33.000Z"
   },
   {
     "site": "Qiita",
@@ -150,12 +168,6 @@
     "pubDate": "Thu, 24 Dec 2026 02:39:11 GMT"
   },
   {
-    "site": "Zenn",
-    "title": "2026年末、AI コーディング環境の現在地",
-    "link": "https://zenn.dev/route06/articles/ada3490bde22a4",
-    "pubDate": "Thu, 24 Dec 2026 02:23:26 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "技術者倫理のないバイブコーダー増えすぎじゃないですか？？",
     "link": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -166,17 +178,5 @@
     "title": "開発以外でバリューを出す",
     "link": "https://qiita.com/hikarunwwwwwwwwwwwwwwww/items/45b3ebffb97b6cfc0f46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-22T23:22:47.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた",
-    "link": "https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-22T15:55:51.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "誰も教えてくれない論文執筆・学会発表の「暗黙知」リスト",
-    "link": "https://qiita.com/lychee1223_Lab/items/1943231ecbc4fce68268?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-22T15:33:54.000Z"
   }
 ]
