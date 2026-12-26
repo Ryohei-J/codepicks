@@ -1,5 +1,17 @@
 [
   {
+    "site": "Zenn",
+    "title": "さよならローカルCLI、Claude Projectsへようこそ",
+    "link": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+    "pubDate": "2026-12-26T10:29:39.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "「もしこのゲームをパクったら？」人気ストリーマーが配信中にAIでインディゲームを複製。開発者の不安広がる | テクノエッジ TechnoEdge",
+    "link": "https://www.techno-edge.net/article/2026/12/26/6177.html",
+    "pubDate": "2026-12-26T10:11:30.000Z"
+  },
+  {
     "site": "Hatena",
     "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
     "link": "https://forbesjapan.com/articles/detail/109990",
@@ -7,9 +19,21 @@
   },
   {
     "site": "Zenn",
-    "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
-    "link": "https://zenn.dev/ito/articles/a1631a5b666a67",
-    "pubDate": "2026-12-26T04:24:26.000Z"
+    "title": "さくらのAI Engineで学ぶナレッジグラフとオントロジー",
+    "link": "https://zenn.dev/sakura_internet/articles/40f1f3884c0d59",
+    "pubDate": "2026-12-26T06:32:25.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "2026年脆弱性報告の大幅増をデータで分析する",
+    "link": "https://qiita.com/tamura__246/items/b92c85e282d87f4a1392?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-26T06:27:57.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "GitHub - GoogleCloudPlatform/knowledge-compiler: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
+    "link": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+    "pubDate": "2026-12-26T05:35:28.000Z"
   },
   {
     "site": "Hatena",
@@ -19,27 +43,27 @@
   },
   {
     "site": "Hatena",
-    "title": "Googleフォトは使いにくい──ありがたいけどね。",
-    "link": "https://ascii.jp/elem/000/004/464/4464599/",
-    "pubDate": "2026-12-26T00:25:17.000Z"
+    "title": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
+    "link": "https://gori.me/macbookair/174212",
+    "pubDate": "2026-12-26T02:14:05.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-    "link": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-    "pubDate": "2026-12-25T17:30:31.000Z"
+    "site": "Qiita",
+    "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす）",
+    "link": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-25T20:32:43.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "大半の現役世代は社会に支えられていない｜八月革命",
+    "link": "https://note.com/clean_macaw118/n/n3b44cacd76d0",
+    "pubDate": "2026-12-25T18:09:02.000Z"
   },
   {
     "site": "Zenn",
     "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
     "link": "https://zenn.dev/ito/articles/a1631a5b666a67",
     "pubDate": "Fri, 25 Dec 2026 16:10:17 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ",
-    "link": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
-    "pubDate": "2026-12-25T15:08:20.000Z"
   },
   {
     "site": "Zenn",
@@ -55,21 +79,15 @@
   },
   {
     "site": "Qiita",
-    "title": "新人ClaudeCodeにサンタを呼んだ話 ～新人AI制御ハーネスの振り返り～",
-    "link": "https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-25T13:58:34.000Z"
+    "title": "Copilot Cowork 1ヶ月1万クレジット生活（クレジット節約 と 品質の差異）",
+    "link": "https://qiita.com/katohiro_fi/items/142d09f75792e310c978?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-25T14:10:24.000Z"
   },
   {
     "site": "Qiita",
-    "title": "2026年振り返り：コミュニティでもらった Give を、今度は自分から【一人アドカレ最終日】",
-    "link": "https://qiita.com/shahin0809/items/c699a9bdd69c1b6e5960?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-25T13:44:16.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara",
-    "link": "https://note.com/universax/n/n24a54bb0d268",
-    "pubDate": "2026-12-25T12:08:04.000Z"
+    "title": "新人ClaudeCodeにサンタを呼んだ話 ～新人AI制御ハーネスの振り返り～",
+    "link": "https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-25T13:58:34.000Z"
   },
   {
     "site": "Zenn",
@@ -82,12 +100,6 @@
     "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
     "link": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
     "pubDate": "Fri, 25 Dec 2026 09:26:38 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
-    "link": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-    "pubDate": "2026-12-25T08:35:45.000Z"
   },
   {
     "site": "Zenn",
@@ -108,28 +120,10 @@
     "pubDate": "Fri, 25 Dec 2026 05:23:37 GMT"
   },
   {
-    "site": "Qiita",
-    "title": "AIで個人開発したアプリを自信満々にエンジニアに見せる度ボロクソに言われて直してもらってる件",
-    "link": "https://qiita.com/tsumura_design/items/7b1fb987b635a3ded002?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-25T04:21:55.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
-    "link": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
-    "pubDate": "Fri, 25 Dec 2026 04:05:26 GMT"
-  },
-  {
     "site": "Zenn",
     "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
     "link": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
     "pubDate": "Fri, 25 Dec 2026 03:26:07 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "AIの日本語は、単語より文の組み立てから直す。yomiyasu作者が語る推敲の設計 - Findy Media",
-    "link": "https://findy-code.io/media/articles/chotto-wakaru-ainihongo",
-    "pubDate": "2026-12-25T03:00:49.000Z"
   },
   {
     "site": "Zenn",
@@ -144,10 +138,10 @@
     "pubDate": "Fri, 25 Dec 2026 01:08:34 GMT"
   },
   {
-    "site": "Qiita",
-    "title": "ZOZO開発組織の2026年の振り返りと現状",
-    "link": "https://qiita.com/sonots/items/74df0913decf87828dce?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-24T22:11:28.000Z"
+    "site": "Zenn",
+    "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+    "link": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+    "pubDate": "Fri, 25 Dec 2026 01:06:59 GMT"
   },
   {
     "site": "Qiita",
@@ -156,10 +150,10 @@
     "pubDate": "2026-12-24T22:09:23.000Z"
   },
   {
-    "site": "Qiita",
-    "title": "AIが書いたコードの説明が読めないので、「読める形」にする skill を作って比べてみた",
-    "link": "https://qiita.com/27am/items/fdef6cceff9d38c28e50?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-24T10:12:24.000Z"
+    "site": "Zenn",
+    "title": "私はMuseと生きていく",
+    "link": "https://zenn.dev/k1ch/articles/muse-life-2026",
+    "pubDate": "2026-12-24T22:07:15.000Z"
   },
   {
     "site": "Qiita",
@@ -178,5 +172,11 @@
     "title": "SVNについて学んだこと",
     "link": "https://qiita.com/kkksuda/items/887ca098391fabfdc211?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-23T22:06:35.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "基本設計書の作成で手戻りを減らすために意識している3つのこと",
+    "link": "https://qiita.com/klock/items/481438fdcad77c506976?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-23T22:05:20.000Z"
   }
 ]
