@@ -6,10 +6,16 @@
     "pubDate": "2026-12-25T20:03:09.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "プロと読み解くRuby 4.1 NEWS - STORES Product Blog",
-    "link": "https://product.st.inc/entry/2026/12/25/232243",
-    "pubDate": "2026-12-25T15:53:52.000Z"
+    "site": "Zenn",
+    "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+    "link": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+    "pubDate": "2026-12-25T17:30:31.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+    "link": "https://zenn.dev/ito/articles/a1631a5b666a67",
+    "pubDate": "Fri, 25 Dec 2026 16:10:17 GMT"
   },
   {
     "site": "Hatena",
@@ -25,27 +31,21 @@
   },
   {
     "site": "Hatena",
-    "title": "6年かけて学んだ「コンテンツづくりの常識」がまったく通用しなくなった話｜とよふく／編集者",
-    "link": "https://note.com/min10green/n/nb10d9584369b",
-    "pubDate": "2026-12-25T12:00:39.000Z"
+    "title": "エンジニアという仕事を緩やかに消滅させ、「暇と退屈」を再獲得していくための個人と組織の覚書｜Yohei Kajiwara",
+    "link": "https://note.com/universax/n/n24a54bb0d268",
+    "pubDate": "2026-12-25T12:08:04.000Z"
   },
   {
     "site": "Hatena",
-    "title": "無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応",
-    "link": "https://forest.watch.impress.co.jp/docs/news/2168153.html",
-    "pubDate": "2026-12-25T10:38:44.000Z"
+    "title": "神はChatGPT Plusユーザーだった",
+    "link": "https://anond.hatelabo.jp/20261225184750",
+    "pubDate": "2026-12-25T10:04:40.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット",
-    "link": "https://www.rakuten-wallet.co.jp/news/2026/122404/",
-    "pubDate": "2026-12-25T08:58:27.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "『スーパーマリオブラザーズ』、AIによって「1分でいきなりエンディング」バグが発見される。RTA界も騒然、ただし“クリア”と呼べるか否か - AUTOMATON",
-    "link": "https://automaton-media.com/articles/newsjp/20261225-487147/",
-    "pubDate": "2026-12-25T08:26:12.000Z"
+    "site": "Zenn",
+    "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+    "link": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+    "pubDate": "2026-12-25T08:35:45.000Z"
   },
   {
     "site": "Zenn",
@@ -66,22 +66,40 @@
     "pubDate": "2026-12-25T06:35:30.000Z"
   },
   {
+    "site": "Hatena",
+    "title": "「Windows Server」で元日0時ちょうどのタスクが実行されないかも、マイクロソフトが注意喚起／回避策は“1分ずらし”",
+    "link": "https://forest.watch.impress.co.jp/docs/news/2167905.html",
+    "pubDate": "2026-12-25T06:29:34.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
     "link": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
     "pubDate": "Fri, 25 Dec 2026 05:23:37 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか | NHKニュース",
-    "link": "https://news.web.nhk/newsweb/na/nd-20261225de97443",
-    "pubDate": "2026-12-25T04:41:36.000Z"
+    "site": "Zenn",
+    "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
+    "link": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
+    "pubDate": "Fri, 25 Dec 2026 04:05:26 GMT"
   },
   {
     "site": "Hatena",
-    "title": "Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆",
-    "link": "https://note.com/mul73/n/n08ef10fec121",
-    "pubDate": "2026-12-25T03:41:10.000Z"
+    "title": "AIの日本語は、単語より文の組み立てから直す。yomiyasu作者が語る推敲の設計 - Findy Media",
+    "link": "https://findy-code.io/media/articles/chotto-wakaru-ainihongo",
+    "pubDate": "2026-12-25T03:00:49.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Exner 日本語入力",
+    "link": "https://exner.jp/",
+    "pubDate": "2026-12-25T02:43:37.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+    "link": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+    "pubDate": "Fri, 25 Dec 2026 02:21:41 GMT"
   },
   {
     "site": "Qiita",
@@ -106,12 +124,6 @@
     "title": "Slackの通知がここまで変わる。文字だけのメッセージを、Block Kitで表とボタン付きに作り直してみた",
     "link": "https://qiita.com/sakakitani/items/1bb394fa53b15b60572a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-25T01:03:14.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
-    "link": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-    "pubDate": "Thu, 24 Dec 2026 23:38:58 GMT"
   },
   {
     "site": "Qiita",
@@ -144,12 +156,6 @@
     "pubDate": "2026-12-24T11:45:57.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "育児を手助けする AI エージェントを作成してみた",
-    "link": "https://zenn.dev/yutakon/articles/2cf328e57dd785",
-    "pubDate": "Thu, 24 Dec 2026 07:08:37 GMT"
-  },
-  {
     "site": "Qiita",
     "title": "設計の重要性、むしろ高まっていませんか？",
     "link": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
@@ -160,12 +166,6 @@
     "title": "チームビルディングとしての雑談のすすめ",
     "link": "https://zenn.dev/gonsee/articles/28b252377563f5",
     "pubDate": "Thu, 24 Dec 2026 03:21:08 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "社内でローカルLLMを構築して使ってみた話",
-    "link": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-    "pubDate": "Thu, 24 Dec 2026 02:39:11 GMT"
   },
   {
     "site": "Qiita",
