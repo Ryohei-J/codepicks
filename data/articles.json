@@ -1,5 +1,23 @@
 [
   {
+    "site": "Hatena",
+    "title": "2026’s Most Viewed Speaker Deck Presentations",
+    "link": "https://blog.speakerdeck.com/2026s-most-viewed-speaker-deck-presentations/",
+    "pubDate": "2026-12-27T01:28:11.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "ベネッセ、全てのデジタルサービス停止　不正アクセスを受け詳細調査 - 日本経済新聞",
+    "link": "https://www.nikkei.com/article/DGXZQOUC260ZV0W6A221C2000000/",
+    "pubDate": "2026-12-26T11:23:09.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "イメージスキャンで見つかった脆弱性の対応順をランタイム情報とAIで決める - Timee Product Team Blog",
+    "link": "https://tech.timee.co.jp/entry/2026/12/26/163047",
+    "pubDate": "2026-12-26T10:58:36.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "さよならローカルCLI、Claude Projectsへようこそ",
     "link": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
@@ -12,16 +30,10 @@
     "pubDate": "2026-12-26T10:11:30.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "ビル・ゲイツが警鐘「AIで仕事は永久に失われる」　リスキリングが無意味になる時代の生存戦略 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
-    "link": "https://forbesjapan.com/articles/detail/109990",
-    "pubDate": "2026-12-26T07:39:03.000Z"
-  },
-  {
     "site": "Zenn",
-    "title": "さくらのAI Engineで学ぶナレッジグラフとオントロジー",
-    "link": "https://zenn.dev/sakura_internet/articles/40f1f3884c0d59",
-    "pubDate": "2026-12-26T06:32:25.000Z"
+    "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+    "link": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+    "pubDate": "Sat, 26 Dec 2026 08:05:24 GMT"
   },
   {
     "site": "Qiita",
@@ -31,21 +43,9 @@
   },
   {
     "site": "Hatena",
-    "title": "GitHub - GoogleCloudPlatform/knowledge-compiler: Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
-    "link": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
-    "pubDate": "2026-12-26T05:35:28.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "Meta Muse Gadgets｜ESP32やRaspberry PiでAIエージェント用デバイスを自作できるオープンソースSDK - TALPKEYBOARD BLOG",
-    "link": "https://www.talpkeyboard.com/entry/meta-muse-gadgets-open-source-esp32-raspberry-pi-ai",
-    "pubDate": "2026-12-26T03:39:32.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "16GBのMacBook Air、19.5GBのAIが4.8GBで動く。毎秒102トークン、無料で使える",
-    "link": "https://gori.me/macbookair/174212",
-    "pubDate": "2026-12-26T02:14:05.000Z"
+    "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ - すまほん!!",
+    "link": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
+    "pubDate": "2026-12-26T01:25:00.000Z"
   },
   {
     "site": "Qiita",
@@ -64,12 +64,6 @@
     "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
     "link": "https://zenn.dev/ito/articles/a1631a5b666a67",
     "pubDate": "Fri, 25 Dec 2026 16:10:17 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
-    "link": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-    "pubDate": "2026-12-25T14:47:00.000Z"
   },
   {
     "site": "Qiita",
@@ -97,6 +91,12 @@
   },
   {
     "site": "Zenn",
+    "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+    "link": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+    "pubDate": "2026-12-25T11:12:19.000Z"
+  },
+  {
+    "site": "Zenn",
     "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
     "link": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
     "pubDate": "Fri, 25 Dec 2026 09:26:38 GMT"
@@ -121,27 +121,27 @@
   },
   {
     "site": "Zenn",
+    "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
+    "link": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
+    "pubDate": "Fri, 25 Dec 2026 04:05:26 GMT"
+  },
+  {
+    "site": "Zenn",
     "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
     "link": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
     "pubDate": "Fri, 25 Dec 2026 03:26:07 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "テストが上手な開発組織をつくるQAエンジニアへ - freee Developers Hub",
+    "link": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25",
+    "pubDate": "2026-12-25T02:33:27.000Z"
   },
   {
     "site": "Zenn",
     "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
     "link": "https://zenn.dev/gemcook/articles/claude-projects-intro",
     "pubDate": "Fri, 25 Dec 2026 02:21:41 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
-    "link": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-    "pubDate": "Fri, 25 Dec 2026 01:08:34 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-    "link": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-    "pubDate": "Fri, 25 Dec 2026 01:06:59 GMT"
   },
   {
     "site": "Qiita",
