@@ -1,9 +1,39 @@
 [
   {
+    "site": "Hatena",
+    "title": "母の携帯料金が２万円超えていて、ドコモショップで理由を聞いたら「相手が電話を切っても自分が切らなければ繋がったままだから」と言われたのだが、そんなことあります？",
+    "link": "https://togetter.com/li/2790734",
+    "pubDate": "2026-12-27T15:10:45.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "2026年末のマシン・開発環境まとめ | ik-fib's page",
+    "link": "https://ik-fib.com/posts/dev-env-2026/",
+    "pubDate": "2026-12-27T10:11:55.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "ping はもう setuid されていないし、raw socket も使ってない",
     "link": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
     "pubDate": "2026-12-27T09:26:20.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "パスキーだから安全だとは思うなよ",
+    "link": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+    "pubDate": "Sun, 27 Dec 2026 09:00:08 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "AIツールをSQLに繋ぐとき「Read-Only権限のDBユーザー」だけでは不十分な4つの理由と5つの防御策",
+    "link": "https://zenn.dev/datahashi/articles/1bbe3af5961383",
+    "pubDate": "2026-12-27T08:58:02.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "装飾画像のaltは空（alt=\"\"）なんじゃなかったの？",
+    "link": "https://qiita.com/ymrl/items/3e5eb0da55a3dfa0cc89?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-27T08:25:45.000Z"
   },
   {
     "site": "Hatena",
@@ -18,10 +48,10 @@
     "pubDate": "Sun, 27 Dec 2026 07:43:48 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心",
-    "link": "https://www.yomiuri.co.jp/national/20261227-GYT1T00013/",
-    "pubDate": "2026-12-27T07:24:24.000Z"
+    "site": "Zenn",
+    "title": "RTX4090で日本語LLMはフルスクラッチできるのか",
+    "link": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+    "pubDate": "Sun, 27 Dec 2026 07:41:58 GMT"
   },
   {
     "site": "Qiita",
@@ -54,22 +84,22 @@
     "pubDate": "2026-12-27T01:25:29.000Z"
   },
   {
+    "site": "Qiita",
+    "title": "「人が書きました」っていいよね",
+    "link": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-27T00:18:53.000Z"
+  },
+  {
     "site": "Hatena",
-    "title": "【第6回】3COINSの「スマホ用サブモニター」をお天気モニターにしてみた〜ESP32を使ってiPhone/Mac無しで表示 | Touch Lab - タッチ ラボ",
-    "link": "https://touchlab.jp/2026/12/3coins-sub-monitor-weather/",
-    "pubDate": "2026-12-26T16:07:34.000Z"
+    "title": "ベネッセの会員サイトへの不正アクセスについてまとめてみた - piyolog",
+    "link": "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+    "pubDate": "2026-12-26T23:33:58.000Z"
   },
   {
-    "site": "Qiita",
-    "title": "2026年に買ってよかった技術書4選【ネットワークエンジニア編】",
-    "link": "https://qiita.com/Kimihusa_Abe/items/aeb18bad2b0bfb7ecfb3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-26T14:12:17.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす） - Qiita",
-    "link": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe",
-    "pubDate": "2026-12-26T12:28:16.000Z"
+    "site": "Hatena",
+    "title": "新しい Claude Projects を触って、Slack と Notion の役割が変わりそうだなと思った話｜Tatsuya Nakano / howdy39",
+    "link": "https://note.com/howdy39/n/n993b2da71f36",
+    "pubDate": "2026-12-26T13:57:38.000Z"
   },
   {
     "site": "Zenn",
@@ -90,16 +120,22 @@
     "pubDate": "Sat, 26 Dec 2026 08:05:24 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "マイナポータルで約30万人の個人情報が漏えいした件についてデジタル庁が釈明",
-    "link": "https://news.mynavi.jp/article/20261226-5605184/",
-    "pubDate": "2026-12-26T04:06:18.000Z"
+    "site": "Qiita",
+    "title": "社内FAQの更新基盤に「microCMS × Dify」という組み合わせがハマりそう",
+    "link": "https://qiita.com/raptony/items/d93f508c1f208178ba84?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-26T02:48:45.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "WindowsのSSD、実は「HDD時代の命令」を変換して動かしていた。本来の速さを引き出す新ドライバー、Windows 11にも導入へ - すまほん!!",
-    "link": "https://smhn.info/202612-windows-11-native-nvme-driver-scsi-translation",
-    "pubDate": "2026-12-26T01:25:00.000Z"
+    "site": "Qiita",
+    "title": "列名バラバラのExcelをpandasで統合し、重複集計と再処理を防ぐ実装",
+    "link": "https://qiita.com/takumi_engineer/items/d694dc46dd5c38ec6961?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-26T00:00:17.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "15分で社内ネットワーク構成図を自動生成する手順（「自動発見」とトポロジー探索を使いこなす）",
+    "link": "https://qiita.com/twsnmp/items/65af2c578f4828eaedfe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-25T20:32:43.000Z"
   },
   {
     "site": "Zenn",
@@ -108,22 +144,10 @@
     "pubDate": "Fri, 25 Dec 2026 16:10:17 GMT"
   },
   {
-    "site": "Qiita",
-    "title": "新人ClaudeCodeにサンタを呼んだ話 ～新人AI制御ハーネスの振り返り～",
-    "link": "https://qiita.com/WdknWdkn/items/6a662c824d907dc8120a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-25T13:58:34.000Z"
-  },
-  {
     "site": "Zenn",
     "title": "デザイナーとエンジニアは筋トレをしなさい",
     "link": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
     "pubDate": "Fri, 25 Dec 2026 11:32:04 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "EOLのPHPと逆に最新のPHPなどオフィシャルリポジトリが提供していない  FreeBSD用の野良pkg を提供する https://pkg.pag.jp",
-    "link": "https://qiita.com/asakawaya/items/16bccd0a77e78d7f50fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-25T11:25:08.000Z"
   },
   {
     "site": "Zenn",
@@ -138,45 +162,21 @@
     "pubDate": "Fri, 25 Dec 2026 07:41:16 GMT"
   },
   {
-    "site": "Zenn",
-    "title": "モンスト DB の Aurora 移行奮闘記",
-    "link": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-    "pubDate": "Fri, 25 Dec 2026 07:01:38 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
-    "link": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
-    "pubDate": "Fri, 25 Dec 2026 05:23:37 GMT"
+    "site": "Qiita",
+    "title": "RHCSAの勉強を始める前に調べたら、不安がどんどん増えた話",
+    "link": "https://qiita.com/raptony/items/cbfbfc02b933fb7fc912?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-25T05:23:40.000Z"
   },
   {
     "site": "Qiita",
-    "title": "【アドカレ完走】アウトプット苦手な新卒1年目が、28本書いて週間1位になった発信を続けるコツ",
-    "link": "https://qiita.com/KyoyaNishida/items/fd3fb354f9011a1ba3dc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-25T01:44:08.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "新卒2年目、決められない私が「判断」について考えたこと",
-    "link": "https://qiita.com/futomaru/items/0c03e518537d512d8212?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-24T22:09:23.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "すきやねん Azure !! を宣伝し隊 -2026 年振り返り-",
-    "link": "https://qiita.com/aktsmm/items/a7bf92660a0f17bb7874?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-24T22:09:01.000Z"
+    "title": "配送ステータスの二重送信と順序逆転をPostgreSQLで防ぐ冪等な更新API設計",
+    "link": "https://qiita.com/takumi_engineer/items/90cc2c20db45c24cacc2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-25T00:00:14.000Z"
   },
   {
     "site": "Qiita",
     "title": "Ansibleを知ってみる。",
     "link": "https://qiita.com/r-haraguchi/items/e6dd67609e97f5aeca0b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-24T22:05:08.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "クソなアーキテクチャ「クソーンアーキテクチャ」を作ってみた",
-    "link": "https://qiita.com/0ts_st/items/b363e7402b06f697fdfc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-24T13:18:43.000Z"
   }
 ]
