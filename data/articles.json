@@ -1,9 +1,63 @@
 [
   {
+    "site": "Hatena",
+    "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入　核開発の外貨稼ぎか - 日本経済新聞",
+    "link": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
+    "pubDate": "2026-12-29T17:55:05.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Google、AI「ジェミニ」のコードがサイバー攻撃で流出　FBIは捜査 - 日本経済新聞",
+    "link": "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/",
+    "pubDate": "2026-12-29T16:55:56.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
+    "link": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
+    "pubDate": "2026-12-29T16:45:14.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "pubDate": "2026-12-29T14:54:12.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "小学館 不正アクセスで約228万人分の個人情報漏えいか | NHKニュース",
+    "link": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
+    "pubDate": "2026-12-29T13:53:59.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
+    "link": "https://zenn.dev/izm/articles/c3be71d879f65e",
+    "pubDate": "Tue, 29 Dec 2026 12:06:37 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "NTT系、クラウドに不正アクセス　731契約分の顧客情報流出か - 日本経済新聞",
+    "link": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/",
+    "pubDate": "2026-12-29T12:02:50.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "2026年 AIハーネスの学びをまとめてみた",
+    "link": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+    "pubDate": "Tue, 29 Dec 2026 12:00:05 GMT"
+  },
+  {
     "site": "Zenn",
     "title": "Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた",
     "link": "https://zenn.dev/kentishi/articles/66c22357266144",
     "pubDate": "Tue, 29 Dec 2026 11:16:02 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "24時間止まらないハーネスの始まりは2行の手順書｜おーたに",
+    "link": "https://note.com/lirispp/n/n3459cb7298d4",
+    "pubDate": "2026-12-29T07:37:02.000Z"
   },
   {
     "site": "Zenn",
@@ -12,46 +66,22 @@
     "pubDate": "Tue, 29 Dec 2026 07:03:41 GMT"
   },
   {
+    "site": "Qiita",
+    "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+    "link": "https://qiita.com/tamura__246/items/f0e37b10af792e152b13?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-29T06:58:52.000Z"
+  },
+  {
     "site": "Hatena",
     "title": "自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ",
     "link": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
     "pubDate": "2026-12-29T06:40:17.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "「20万円以下でゲーミングPC」は過去の話――価格に翻弄された自作PC市場の1年",
-    "link": "https://www.itmedia.co.jp/pcuser/articles/2612/29/news027.html",
-    "pubDate": "2026-12-29T06:17:23.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "mise がすごい進化していた",
-    "link": "https://tellme.tokyo/post/2026/12/28/mise-evolution/",
-    "pubDate": "2026-12-29T05:27:10.000Z"
-  },
-  {
     "site": "Zenn",
-    "title": "今度こそクラウド環境に移行しよう",
-    "link": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-    "pubDate": "2026-12-29T05:17:47.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "転職をしました｜chihiroxx",
-    "link": "https://sizu.me/chihiroxx/posts/798dnhadk4fb",
-    "pubDate": "2026-12-29T04:19:00.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "「時間がない」69歳の孫正義氏、AIに人生かけたが株価は半分（中央日報日本語版） - Yahoo!ニュース",
-    "link": "https://news.yahoo.co.jp/articles/fe321403ac5733924e8e0cd1900f387a824dbdf2",
-    "pubDate": "2026-12-29T03:34:12.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
-    "link": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-    "pubDate": "2026-12-29T03:07:07.000Z"
+    "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+    "link": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+    "pubDate": "Tue, 29 Dec 2026 05:06:29 GMT"
   },
   {
     "site": "Qiita",
@@ -84,16 +114,16 @@
     "pubDate": "2026-12-29T00:03:27.000Z"
   },
   {
+    "site": "Qiita",
+    "title": "引き継いだ古いサーバーの現状を読み取り専用で棚卸しするPythonスクリプト",
+    "link": "https://qiita.com/takumi_engineer/items/193335e7d64794e5cd37?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-29T00:00:15.000Z"
+  },
+  {
     "site": "Zenn",
     "title": "妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する",
     "link": "https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust",
     "pubDate": "Mon, 28 Dec 2026 23:00:05 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した - Qiita",
-    "link": "https://qiita.com/poruruba/items/8c5c90881d557707a49f",
-    "pubDate": "2026-12-28T21:17:24.000Z"
   },
   {
     "site": "Zenn",
@@ -108,52 +138,22 @@
     "pubDate": "Mon, 28 Dec 2026 18:53:37 GMT"
   },
   {
-    "site": "Zenn",
-    "title": "FFT のアルゴリズムを数学的に改善した話",
-    "link": "https://zenn.dev/genf740/articles/ef51af57052140",
-    "pubDate": "Mon, 28 Dec 2026 16:48:04 GMT"
+    "site": "Qiita",
+    "title": "【ざっくり理解】Antigravityの/swarmは何がうれしいのか ― サブエージェントとの違いから読み解く",
+    "link": "https://qiita.com/Tadataka_Takahashi/items/eb0d4f25235719acc8c9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-28T14:40:39.000Z"
   },
   {
     "site": "Qiita",
-    "title": "Claude CodeのスキルをAI自身に改善させる仕組み：指摘を記録し、再現ケースで確かめ、採用は人が決める",
-    "link": "https://qiita.com/gataca27/items/7cb830ba736ed18b36c5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-28T11:58:46.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "AWS Ops Agent の GitHub 連携エラーは AWS 側の不具合だった ～修正済みなので登録し直せば使える～",
-    "link": "https://qiita.com/_YukiOgawa/items/2aa1a71b62d465315521?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-28T11:17:48.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "データ指向アプリケーションデザインを読んでみた！",
-    "link": "https://qiita.com/bisketoriba/items/732b2203943f3b92fc32?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-28T08:13:27.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた",
-    "link": "https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-28T06:18:27.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "LLMを使って自分専用の推薦システムを作る",
-    "link": "https://zenn.dev/catatsuy/articles/ae2dcf867e7404",
-    "pubDate": "Mon, 28 Dec 2026 05:57:46 GMT"
+    "title": "2026年セキュリティ総括：ゼロデイより怖かった「平時の棚卸し不足」6選と、年末を支えた現場への労い",
+    "link": "https://qiita.com/kakunin_san/items/c71e1745bba7a0e6c52c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-27T20:08:10.000Z"
   },
   {
     "site": "Qiita",
     "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
     "link": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-27T17:04:48.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "AI駆動開発を行うためのタスク管理方針",
-    "link": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-    "pubDate": "Sun, 27 Dec 2026 15:00:00 GMT"
   },
   {
     "site": "Qiita",
