@@ -1,9 +1,39 @@
 [
   {
     "site": "Hatena",
-    "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入　核開発の外貨稼ぎか - 日本経済新聞",
-    "link": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
-    "pubDate": "2026-12-29T17:55:05.000Z"
+    "title": "海賊版より厄介？　ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+    "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/",
+    "pubDate": "2026-12-30T04:01:48.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "印刷業界で「入稿データはAIで作ってますけど大丈夫ですか？」という質問に、「AIってイラレのことですよね？」とAdobe IllustratorかAIなのかを確認するのが面倒くさい",
+    "link": "https://togetter.com/li/2791883",
+    "pubDate": "2026-12-30T01:21:16.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "振る舞いを保証するテストツールの比較",
+    "link": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+    "pubDate": "Wed, 30 Dec 2026 00:53:30 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+    "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+    "pubDate": "2026-12-29T22:57:22.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "インターネット激動の30年・300の出来事【全リスト】　創刊30周年「INTERNET Watch」が見た1996-2025 バックナンバーで振り返る",
+    "link": "https://internet.watch.impress.co.jp/docs/special/2165645.html",
+    "pubDate": "2026-12-29T21:20:30.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "2026年 AIハーネスの学びをまとめてみた",
+    "link": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+    "pubDate": "2026-12-29T21:06:24.000Z"
   },
   {
     "site": "Hatena",
@@ -12,34 +42,10 @@
     "pubDate": "2026-12-29T16:55:56.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表（ビジネス＋IT） - Yahoo!ニュース",
-    "link": "https://news.yahoo.co.jp/articles/0fb0c4d9ce19d7d359a5d81cee46cb09dfa9dfd4",
-    "pubDate": "2026-12-29T16:45:14.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "Unauthorized exfiltration from a testing environment",
-    "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-    "pubDate": "2026-12-29T14:54:12.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "小学館 不正アクセスで約228万人分の個人情報漏えいか | NHKニュース",
-    "link": "https://news.web.nhk/newsweb/na/nd-20261229de99318",
-    "pubDate": "2026-12-29T13:53:59.000Z"
-  },
-  {
     "site": "Zenn",
     "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
     "link": "https://zenn.dev/izm/articles/c3be71d879f65e",
     "pubDate": "Tue, 29 Dec 2026 12:06:37 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "NTT系、クラウドに不正アクセス　731契約分の顧客情報流出か - 日本経済新聞",
-    "link": "https://www.nikkei.com/article/DGXZQOUC292ES0Z21C26A2000000/",
-    "pubDate": "2026-12-29T12:02:50.000Z"
   },
   {
     "site": "Zenn",
@@ -49,9 +55,15 @@
   },
   {
     "site": "Zenn",
-    "title": "Datadog の Rust 向け SDK は OpenTelemetry をどう使っているのか、実装を追ってみた",
-    "link": "https://zenn.dev/kentishi/articles/66c22357266144",
-    "pubDate": "Tue, 29 Dec 2026 11:16:02 GMT"
+    "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+    "link": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+    "pubDate": "2026-12-29T11:59:23.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "PC価格高騰で需要低迷　ASUS・Acer・MSIの在庫が約3.3兆円に急増",
+    "link": "https://sumahodigest.com/?p=79624",
+    "pubDate": "2026-12-29T08:02:40.000Z"
   },
   {
     "site": "Hatena",
@@ -66,22 +78,28 @@
     "pubDate": "Tue, 29 Dec 2026 07:03:41 GMT"
   },
   {
+    "site": "Zenn",
+    "title": "リプレイスのE2Eテストで「旧システムと同じ動きをする」をどう確かめたか：ゴールデンマスターテストの実践",
+    "link": "https://zenn.dev/appleworld/articles/7022c06ac6d82e",
+    "pubDate": "Tue, 29 Dec 2026 07:00:06 GMT"
+  },
+  {
     "site": "Qiita",
     "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
     "link": "https://qiita.com/tamura__246/items/f0e37b10af792e152b13?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-29T06:58:52.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "自分専用 IME は良いぞという話 - NyaRuRuが地球にいたころ",
-    "link": "https://nyaruru.hatenablog.com/entry/2026/12/28/181923",
-    "pubDate": "2026-12-29T06:40:17.000Z"
-  },
-  {
     "site": "Zenn",
     "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
     "link": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
     "pubDate": "Tue, 29 Dec 2026 05:06:29 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "Microsoftのエンジニアが普段から使っているWindows 11の便利な設定10選",
+    "link": "https://news.mynavi.jp/techplus/article/20261229-5520300/",
+    "pubDate": "2026-12-29T03:07:05.000Z"
   },
   {
     "site": "Qiita",
@@ -108,22 +126,10 @@
     "pubDate": "Tue, 29 Dec 2026 00:20:14 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "みんなの買ってよかったもの 2026",
-    "link": "https://minnano-best-buy-2026.yusuke.run/",
-    "pubDate": "2026-12-29T00:03:27.000Z"
-  },
-  {
     "site": "Qiita",
     "title": "引き継いだ古いサーバーの現状を読み取り専用で棚卸しするPythonスクリプト",
     "link": "https://qiita.com/takumi_engineer/items/193335e7d64794e5cd37?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-29T00:00:15.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する",
-    "link": "https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust",
-    "pubDate": "Mon, 28 Dec 2026 23:00:05 GMT"
   },
   {
     "site": "Zenn",
@@ -172,11 +178,5 @@
     "title": "「人が書きました」っていいよね",
     "link": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-27T00:18:53.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "pstackを導入するとClaude Codeのワークフローはどう変わるのか",
-    "link": "https://blog.lai.so/pstack/",
-    "pubDate": "2026-12-26T12:09:25.000Z"
   }
 ]
