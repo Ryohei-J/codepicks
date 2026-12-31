@@ -1,5 +1,71 @@
 [
   {
+    "site": "Qiita",
+    "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
+    "link": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
+    "pubDate": "2026-12-31T11:37:01.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "はてなスターランキング2026 - ゆとりずむ",
+    "link": "https://www.yutorism.jp/entry/HatenaStarRanking2026",
+    "pubDate": "2026-12-31T10:57:39.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
+    "link": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
+    "pubDate": "Thu, 31 Dec 2026 10:02:05 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "2026年にやったこと - k0kubun's blog",
+    "link": "https://k0kubun.hatenablog.com/entry/2026-summary",
+    "pubDate": "2026-12-31T09:53:18.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+    "link": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+    "pubDate": "Thu, 31 Dec 2026 08:38:19 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "pg_parallel_bulkloadをどう速くしたか：AIと進めた計測と改善",
+    "link": "https://zenn.dev/xtakei/articles/pg-parallel-bulkload-2",
+    "pubDate": "Thu, 31 Dec 2026 08:27:05 GMT"
+  },
+  {
+    "site": "Zenn",
+    "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+    "link": "https://zenn.dev/neoai/articles/2832d92c146f4b",
+    "pubDate": "Thu, 31 Dec 2026 08:23:38 GMT"
+  },
+  {
+    "site": "Qiita",
+    "title": "AIに禁止した言葉がまた出る問題、自作のチェックツールで7割消えた",
+    "link": "https://qiita.com/nogataka/items/c0e892ba919e4d59c3a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-31T04:34:43.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "大学生エンジニアが2026年を振り返った",
+    "link": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+    "pubDate": "Thu, 31 Dec 2026 04:23:24 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "2026年 俺が愛した本たち 非技術書編 - じゃあ、おうちで学べる",
+    "link": "https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145",
+    "pubDate": "2026-12-31T04:22:54.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "LOG_LEVEL=DEBUG にしたら、boto3 がパスワードをログに残していた",
+    "link": "https://zenn.dev/peishim/articles/57db4a419282d9",
+    "pubDate": "Thu, 31 Dec 2026 03:55:01 GMT"
+  },
+  {
     "site": "Hatena",
     "title": "2026年、AIとソフトウェア開発の現在地｜すてぃお",
     "link": "https://note.com/suthio/n/n19184f0b19e5",
@@ -7,51 +73,27 @@
   },
   {
     "site": "Hatena",
-    "title": "大きめの地震の時、大人しめのエンジニアが咄嗟に背後のロッカーを支えて手前のデスクにいた女性を下に隠れるように誘導、後にその女性と付き合った話がキュンとくる",
-    "link": "https://togetter.com/li/2792584",
-    "pubDate": "2026-12-31T01:57:29.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "アマゾンの防犯カメラ「Ring」、本体を盗まれるもクラウドの録画が捜査に貢献",
-    "link": "https://k-tai.watch.impress.co.jp/docs/news/2168158.html",
-    "pubDate": "2026-12-31T01:34:00.000Z"
+    "title": "「いただきます」「ごちそうさま」における感謝は誰/何に対するものなのか",
+    "link": "https://www.jstage.jst.go.jp/article/tfumhk/12/0/12_57/_article/-char/ja/",
+    "pubDate": "2026-12-31T03:22:06.000Z"
   },
   {
     "site": "Zenn",
-    "title": "開発環境現状確認 2026/12",
-    "link": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-    "pubDate": "2026-12-31T01:29:21.000Z"
+    "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
+    "link": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
+    "pubDate": "Thu, 31 Dec 2026 02:57:49 GMT"
   },
   {
     "site": "Zenn",
-    "title": "自動テストで Cloudflare のチャレンジページをどう扱うか",
-    "link": "https://zenn.dev/kaptra/articles/e8a33b77c75f9c",
-    "pubDate": "Thu, 31 Dec 2026 01:28:02 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "Supabaseの最大接続数は200なのに、なぜ15本で上限に達したのか",
-    "link": "https://zenn.dev/akashi92511017/articles/d9d83b48481f80",
-    "pubDate": "Thu, 31 Dec 2026 01:25:14 GMT"
+    "title": "神の存在証明に学ぶLeanの活用と限界について",
+    "link": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+    "pubDate": "Thu, 31 Dec 2026 01:02:40 GMT"
   },
   {
     "site": "Zenn",
     "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
     "link": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
     "pubDate": "Thu, 31 Dec 2026 00:34:47 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検",
-    "link": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
-    "pubDate": "Thu, 31 Dec 2026 00:33:53 GMT"
-  },
-  {
-    "site": "Hatena",
-    "title": "AI 時代の開発と「形式検証」 〜 なぜ今 形式検証なのか 〜 | ドクセル",
-    "link": "https://www.docswell.com/s/3402128/K3JP6M-2026-12-29-214841",
-    "pubDate": "2026-12-31T00:11:13.000Z"
   },
   {
     "site": "Hatena",
@@ -61,15 +103,33 @@
   },
   {
     "site": "Hatena",
-    "title": "【AIこんな感じで使ってます】 駅に着くたびAIが反応する。MuseとHermes Agentを常駐させた毎日",
-    "link": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2168677.html",
-    "pubDate": "2026-12-30T22:26:22.000Z"
+    "title": "Meta「Muse」の危険性と安全設定｜垢BAN・無断購入・住所バレの自衛策",
+    "link": "https://studiomasakaki.com/articles/13180167/",
+    "pubDate": "2026-12-30T19:52:52.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "vol.013 今、AI開発で起こっていること──Anthropic内部モデルのMETR調査レポート解説 - kazeto.jp",
-    "link": "https://kazeto.jp/2026/12/30/vol-013-%E4%BB%8A%E3%80%81ai%E9%96%8B%E7%99%BA%E3%81%A7%E8%B5%B7%E3%81%93%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E2%94%80%E2%94%80anthropic%E5%86%85%E9%83%A8%E3%83%A2%E3%83%87%E3%83%AB/",
-    "pubDate": "2026-12-30T16:40:49.000Z"
+    "site": "Zenn",
+    "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
+    "link": "https://zenn.dev/isamisushi/articles/597133d71880c6",
+    "pubDate": "2026-12-30T16:39:43.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "Lambda MicroVMsの自動再開を使うときの注意点。止めたあと最初につなぐと、12台すべてでエラーになった",
+    "link": "https://qiita.com/Haradasn/items/890fbdfaca196db9a73c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-30T15:54:36.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年",
+    "link": "https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-30T15:45:40.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた",
+    "link": "https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-30T15:25:28.000Z"
   },
   {
     "site": "Hatena",
@@ -78,46 +138,22 @@
     "pubDate": "2026-12-30T15:04:17.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
-    "link": "https://gigazine.net/news/20261230-open-notebook/",
-    "pubDate": "2026-12-30T14:08:33.000Z"
-  },
-  {
     "site": "Zenn",
     "title": "開発環境現状確認 2026/12",
     "link": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
     "pubDate": "Wed, 30 Dec 2026 13:56:34 GMT"
   },
   {
-    "site": "Zenn",
-    "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
-    "link": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-    "pubDate": "Wed, 30 Dec 2026 08:27:30 GMT"
+    "site": "Qiita",
+    "title": "ElixirChipの鼓動⑦ 2つのデータセンターがElixirChipで動き始める ～君は高速分散データ処理とエッジコンピューティングの未来を見る ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+    "link": "https://qiita.com/piacerex/items/681239c933d8f81a21d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-30T11:51:10.000Z"
   },
   {
     "site": "Qiita",
     "title": "私の AGENTS.md を紹介します",
     "link": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-30T07:04:37.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "CYCOMPE 2026 で優勝した話",
-    "link": "https://zenn.dev/risu729/articles/92737987abb92c",
-    "pubDate": "Wed, 30 Dec 2026 05:45:50 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
-    "link": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-    "pubDate": "Wed, 30 Dec 2026 04:34:18 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "正月はMuse Gadgetsで遊ぼう！インストールがすごく簡単になってるよ！",
-    "link": "https://qiita.com/moritalous/items/a7f55bef430f38bafc63?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-30T04:14:25.000Z"
   },
   {
     "site": "Qiita",
@@ -127,39 +163,9 @@
   },
   {
     "site": "Qiita",
-    "title": "デジタル庁のAI駆動開発実践ガイドブックを読んでみた：現場SEの本音",
-    "link": "https://qiita.com/kkwork/items/b8e6b1df0d4696f10f49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-30T02:56:59.000Z"
-  },
-  {
-    "site": "Zenn",
-    "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
-    "link": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-    "pubDate": "Wed, 30 Dec 2026 02:08:33 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "振る舞いを保証するテストツールの比較",
-    "link": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-    "pubDate": "Wed, 30 Dec 2026 00:53:30 GMT"
-  },
-  {
-    "site": "Qiita",
-    "title": "今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
-    "link": "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-29T17:09:10.000Z"
-  },
-  {
-    "site": "Qiita",
     "title": "【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ",
     "link": "https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-29T15:59:22.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "AIに任せたら逆に開発が苦しくなったので、伴走してもらうことにした",
-    "link": "https://qiita.com/moyomoyomoyo/items/b69d29207b13c49df013?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-29T09:06:39.000Z"
   },
   {
     "site": "Qiita",
@@ -172,11 +178,5 @@
     "title": "認証と認可の違いを、WHEREの書き忘れから学ぶ",
     "link": "https://qiita.com/Pigeon_gate/items/c218c0519eb43f977769?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-29T01:30:53.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "SharePoint の Copilot で複数リストをまたいだダッシュボードが作れるか試してみた",
-    "link": "https://qiita.com/Takashi_Masumori/items/b77b584b6494fa056356?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-28T06:18:27.000Z"
   }
 ]
