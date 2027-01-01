@@ -1,33 +1,81 @@
 [
   {
     "site": "Zenn",
+    "title": "2027 年は Applied AI と Anything Factory の元年になる",
+    "link": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+    "pubDate": "Fri, 01 Jan 2027 16:42:30 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+    "link": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+    "pubDate": "2027-01-01T14:48:35.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+    "link": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+    "pubDate": "Fri, 01 Jan 2027 14:43:55 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "How we exposed customer account details on December 30",
+    "link": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "pubDate": "2027-01-01T14:18:18.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+    "link": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
+    "pubDate": "2027-01-01T14:16:53.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "2027年からエンジニアは不要になるって本当ですか？ - 芳賀 雅樹 のページ",
+    "link": "https://silasol.la/posts/2027-01-01-01_are-engineers-obsolete/",
+    "pubDate": "2027-01-01T13:56:18.000Z"
+  },
+  {
+    "site": "Qiita",
+    "title": "年間100万PV読まれた年に、480時間かけた個人開発はユーザー0人で終わった",
+    "link": "https://qiita.com/teppei19980914/items/7ac4981ac31b5d3124d0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2027-01-01T12:48:33.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "目次 — AI駆動型セキュア設計・開発",
+    "link": "https://sorane.dev/books/security/ja/toc",
+    "pubDate": "2027-01-01T12:39:48.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "人に見せるREADMEをもっとリッチにしよう",
+    "link": "https://zenn.dev/9me/articles/a56f10b524878f",
+    "pubDate": "2027-01-01T10:33:09.000Z"
+  },
+  {
+    "site": "Zenn",
     "title": "2027年、新言語Bloodで変わるAI駆動開発",
     "link": "https://zenn.dev/karamage/articles/49662933e2b0ae",
     "pubDate": "2027-01-01T10:16:24.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "新しい曲を無限に無料で演奏し続ける、生成AI非使用のジャズ、フュージョン、ボサノヴァのバンドを公開。そして妻がピアノの前に座ってジャズを弾き始めた（CloseBox） | テクノエッジ TechnoEdge",
-    "link": "https://www.techno-edge.net/article/2027/01/01/6204.html",
-    "pubDate": "2027-01-01T08:17:47.000Z"
+    "site": "Qiita",
+    "title": "【個人開発】毎朝LINEに英語のニュースが届くアプリ「DailyEnglish」を作りました！【Hono/Cloudflare Workers/D1/Workers AI/Drizzle/LINE Messaging API】",
+    "link": "https://qiita.com/keikeigo/items/3fb9cf2fc4bdb851b4ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2027-01-01T08:01:25.000Z"
   },
   {
     "site": "Hatena",
-    "title": "AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei",
-    "link": "https://note.com/goroman/n/n6716ea83390b",
-    "pubDate": "2027-01-01T03:52:50.000Z"
+    "title": "ESP32-S3を小型サーバーにするOSを個人が開発 - FabScene（ファブシーン）",
+    "link": "https://fabscene.com/new/news/espix-esp32-s3-unix-like-os-ssh-server/",
+    "pubDate": "2027-01-01T06:03:52.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "普段使ってる開発環境 2027 年初 - tokuhirom's blog",
-    "link": "https://blog.64p.org/entry/2027/01/01/101550",
-    "pubDate": "2027-01-01T03:00:45.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "目次 — AI駆動型セキュア設計・開発",
-    "link": "https://sorane.dev/books/security/toc",
-    "pubDate": "2027-01-01T01:44:13.000Z"
+    "site": "Qiita",
+    "title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した",
+    "link": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2027-01-01T04:51:12.000Z"
   },
   {
     "site": "Zenn",
@@ -43,12 +91,6 @@
   },
   {
     "site": "Hatena",
-    "title": "「仕事思い出してやめてくれってなった」NHKの「ゆく年くる年」でまさかのサイバーセキュリティ企業（NTT）を中継、休み中のエンジニアにダメージを与えてしまう",
-    "link": "https://togetter.com/li/2793261",
-    "pubDate": "2027-01-01T01:28:56.000Z"
-  },
-  {
-    "site": "Hatena",
     "title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
     "link": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
     "pubDate": "2027-01-01T01:10:06.000Z"
@@ -60,52 +102,22 @@
     "pubDate": "Fri, 01 Jan 2027 00:14:42 GMT"
   },
   {
-    "site": "Hatena",
-    "title": "「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono",
-    "link": "https://note.com/viz2k/n/naa78d24ee1a5",
-    "pubDate": "2026-12-31T23:48:25.000Z"
-  },
-  {
     "site": "Zenn",
     "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
     "link": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
     "pubDate": "Thu, 31 Dec 2026 22:05:06 GMT"
   },
   {
-    "site": "Zenn",
-    "title": "Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算",
-    "link": "https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization",
-    "pubDate": "Thu, 31 Dec 2026 10:48:00 GMT"
-  },
-  {
     "site": "Qiita",
-    "title": "AI Builders Day 2026を開催しました！",
-    "link": "https://qiita.com/har1101/items/d6987ec63d34d3e4e584?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-31T09:35:13.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
-    "link": "https://www.techno-edge.net/article/2026/12/31/6200.html",
-    "pubDate": "2026-12-31T09:29:55.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "2026年の振り返りと2027年の抱負",
-    "link": "https://qiita.com/ryu0947/items/f177cc7192416a58ea51?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-31T09:28:26.000Z"
+    "title": "学習におけるアウトプットについてのメモ",
+    "link": "https://qiita.com/J-T_ky2g/items/1c1887f90c89eb537f0b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+    "pubDate": "2026-12-31T16:18:22.000Z"
   },
   {
     "site": "Zenn",
     "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
     "link": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
     "pubDate": "Thu, 31 Dec 2026 08:38:19 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
-    "link": "https://zenn.dev/neoai/articles/2832d92c146f4b",
-    "pubDate": "Thu, 31 Dec 2026 08:23:38 GMT"
   },
   {
     "site": "Qiita",
@@ -145,12 +157,6 @@
   },
   {
     "site": "Qiita",
-    "title": "【Copilot in Excel】3つの組み込みスキルを活用！Power Queryによるデータ結合から差異分析、インタラクティブダッシュボード作成まで",
-    "link": "https://qiita.com/makinono/items/1cc4f6b904275046a796?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-30T16:49:01.000Z"
-  },
-  {
-    "site": "Qiita",
     "title": "本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年",
     "link": "https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-30T15:45:40.000Z"
@@ -160,12 +166,6 @@
     "title": "「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた",
     "link": "https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-30T15:25:28.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "私の AGENTS.md を紹介します",
-    "link": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-    "pubDate": "2026-12-30T07:04:37.000Z"
   },
   {
     "site": "Hatena",
