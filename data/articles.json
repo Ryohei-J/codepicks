@@ -1,6 +1,24 @@
 [
   {
     "site": "Hatena",
+    "title": "「仕事思い出してやめてくれってなった」NHKの「ゆく年くる年」でまさかのサイバーセキュリティ企業（NTT）を中継、休み中のエンジニアにダメージを与えてしまう",
+    "link": "https://togetter.com/li/2793261",
+    "pubDate": "2027-01-01T01:28:56.000Z"
+  },
+  {
+    "site": "Zenn",
+    "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+    "link": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+    "pubDate": "Fri, 01 Jan 2027 00:14:42 GMT"
+  },
+  {
+    "site": "Hatena",
+    "title": "「手を動かすこと」自体に価値があった時代の終わり｜Keiichiro Ono",
+    "link": "https://note.com/viz2k/n/naa78d24ee1a5",
+    "pubDate": "2026-12-31T23:48:25.000Z"
+  },
+  {
+    "site": "Hatena",
     "title": "もっとも効果的な、AI臭のする文章の脱臭スキル",
     "link": "https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107",
     "pubDate": "2026-12-31T15:17:27.000Z"
@@ -13,27 +31,15 @@
   },
   {
     "site": "Hatena",
-    "title": "LINEヤフー、地方自治体のAI活用へ社員30人出向　デジタル格差縮小へ - 日本経済新聞",
-    "link": "https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/",
-    "pubDate": "2026-12-31T13:41:48.000Z"
+    "title": "Apple Silicon M1～M6上でLinux/Windowsを動作させるオープンソースプラットフォーム「Aurora Silicon」",
+    "link": "https://gigazine.net/news/20261231-linux-on-apple-silicon-m1-m6/",
+    "pubDate": "2026-12-31T14:01:16.000Z"
   },
   {
     "site": "Hatena",
     "title": "GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト",
     "link": "https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/",
     "pubDate": "2026-12-31T13:25:49.000Z"
-  },
-  {
-    "site": "Qiita",
-    "title": "Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita",
-    "link": "https://qiita.com/_nambu_/items/eeb2adb746e14eff8271",
-    "pubDate": "2026-12-31T11:37:01.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "はてなスターランキング2026 - ゆとりずむ",
-    "link": "https://www.yutorism.jp/entry/HatenaStarRanking2026",
-    "pubDate": "2026-12-31T10:57:39.000Z"
   },
   {
     "site": "Hatena",
@@ -58,6 +64,12 @@
     "title": "AI Builders Day 2026を開催しました！",
     "link": "https://qiita.com/har1101/items/d6987ec63d34d3e4e584?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-31T09:35:13.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "米NSAなど5機関、AIで弱体化した現行暗号を名指し公表。あと4年許容から直ちに非推奨など、耐量子暗号移行が3年～8年前倒し | テクノエッジ TechnoEdge",
+    "link": "https://www.techno-edge.net/article/2026/12/31/6200.html",
+    "pubDate": "2026-12-31T09:29:55.000Z"
   },
   {
     "site": "Zenn",
@@ -90,28 +102,22 @@
     "pubDate": "Thu, 31 Dec 2026 07:42:46 GMT"
   },
   {
+    "site": "Zenn",
+    "title": "AWSで通知しておくべきセキュリティ設定",
+    "link": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
+    "pubDate": "Thu, 31 Dec 2026 07:29:02 GMT"
+  },
+  {
     "site": "Hatena",
     "title": "GitHub - OWASP/cve-lite-cli: Fast, developer-friendly dependency vulnerability scanner for JavaScript, TypeScript and Python: local lockfile and requirements scanning, OSV matching, direct vs transitive visibility, --fix, SBOMs, and practical remediation",
     "link": "https://github.com/OWASP/CVE-Lite-CLI",
     "pubDate": "2026-12-31T07:24:11.000Z"
   },
   {
-    "site": "Hatena",
-    "title": "Cloudflareだけで個人用メールボックスを自作した設計とセキュリティ対策",
-    "link": "https://ayumax.net/ja/entry/2026/12/30/235500/",
-    "pubDate": "2026-12-31T06:21:25.000Z"
-  },
-  {
     "site": "Qiita",
     "title": "AIに禁止した言葉がまた出る問題、自作のチェックツールで7割消えた",
     "link": "https://qiita.com/nogataka/items/c0e892ba919e4d59c3a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-31T04:34:43.000Z"
-  },
-  {
-    "site": "Hatena",
-    "title": "2026年 俺が愛した本たち 非技術書編 - じゃあ、おうちで学べる",
-    "link": "https://syu-m-5151.hatenablog.com/entry/2026/12/31/132145",
-    "pubDate": "2026-12-31T04:22:54.000Z"
   },
   {
     "site": "Zenn",
@@ -124,12 +130,6 @@
     "title": "神の存在証明に学ぶLeanの活用と限界について",
     "link": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
     "pubDate": "Thu, 31 Dec 2026 01:02:40 GMT"
-  },
-  {
-    "site": "Zenn",
-    "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
-    "link": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
-    "pubDate": "Thu, 31 Dec 2026 00:34:47 GMT"
   },
   {
     "site": "Qiita",
@@ -150,14 +150,8 @@
     "pubDate": "2026-12-30T15:25:28.000Z"
   },
   {
-    "site": "Zenn",
-    "title": "開発環境現状確認 2026/12",
-    "link": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-    "pubDate": "Wed, 30 Dec 2026 13:56:34 GMT"
-  },
-  {
     "site": "Qiita",
-    "title": "ElixirChipの鼓動⑦ 2つのデータセンターがElixirChipで動き始める ～君は高速分散データ処理とエッジコンピューティングの未来を見る ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+    "title": "ElixirChipの鼓動⑦ 2つのデータセンターがElixirChipで動き始める ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
     "link": "https://qiita.com/piacerex/items/681239c933d8f81a21d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-30T11:51:10.000Z"
   },
@@ -178,5 +172,11 @@
     "title": "【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ",
     "link": "https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
     "pubDate": "2026-12-29T15:59:22.000Z"
+  },
+  {
+    "site": "Hatena",
+    "title": "AI 2027",
+    "link": "https://ai-2027.com/ja",
+    "pubDate": "2026-12-28T07:06:28.000Z"
   }
 ]
